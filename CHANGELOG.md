@@ -1,3 +1,10 @@
+# v0.3.0-beta
+
+- Experimental opt-in Steamworks worker for uninstalled catalog titles, account/license/AppID verification, real achievement status retrieval and permission diagnostics.
+- Only confirmed locked, client-writable achievements can be submitted. Server/unknown permissions blocked; Steam callback and fresh read required.
+- Local system WinTrust validates Valve-signed runtime DLLs; not bundled. No credentials or Ubisoft impersonation.
+- Offline synthetic tests, local Valhalla schema diagnosis (94 protected entries), and versioned bilingual illustrated guide. No live Steam unlock or headless Ubisoft synchronization verified.
+
 # Changelog
 
 ## 0.2.0-beta — Public release

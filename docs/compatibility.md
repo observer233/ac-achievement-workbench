@@ -29,3 +29,10 @@ Snapshot: 2026-12-23. These are public Steam achievement definitions, **not** on
 Most public Steam internal names resemble `AC…_Ach_57`; Origins and Odyssey return `001`-style numeric names. Their numeric portions are **candidates**, not proven Ubisoft IDs. The original AC III public list skips internal ID 32.
 
 Parsing: validated by synthetic records and read-only local examples. Definition catalog: queried public Steam API and local Steam schema. Each game's server synchronization: unverified. Changing a local record may be rejected or overwritten by either service.
+
+
+## v0.3.0-beta Steam-mode evidence
+
+The new opt-in Steam-mode dialog is independent of local Ubisoft cache processing. It recognizes local Steam accounts and schema permissions, checks account/AppID/online license using a short separate Steamworks session, and only allows submission when the local Steam definition is explicitly client-writable (permission 0), the live status is locked, and the user confirms. Server-protected and unknown permissions are not bypassed.
+
+**Observed Valhalla schema:** all 94 local definitions protected, including `ACValhalla_Ach_93` and `ACValhalla_Ach_94` (permission 2). This is public definition metadata, not private progress or proof of a live achievement write. Read/write Steamworks worker behavior is covered with offline synthetic fixtures; real online session initialization for uninstalled games, server unlock and Ubisoft headless sync are unverified. See [Steamworks documentation on server permissions](https://partner.steamgames.com/doc/features/achievements#game_server_stats) and [v0.3.0 guide](tutorials/v0.3.0-beta/guide.en.md).

@@ -21,7 +21,7 @@ import urllib.request
 import webbrowser
 from dataclasses import dataclass
 
-VERSION = '0.2.0'
+VERSION = '0.3.0'
 from pathlib import Path
 from i18n import L, tr, configure, game_name
 
@@ -497,7 +497,7 @@ def gui(smoke=False):
     head = ttk.Frame(root, padding=(18,12))
     head.pack(fill='x')
     ttk.Label(head,text=L('刺客信条 · 成就工作台'),style='Title.TLabel').pack(side='left')
-    ttk.Label(head,text=L('Steam / Ubisoft Connect  •  本地缓存工具'),foreground='#64748b').pack(side='left',padx=16)
+    ttk.Label(head,text=tr('Steam / Ubisoft Connect · 成就工具','Steam / Ubisoft Connect · Achievement tools'),foreground='#64748b').pack(side='left',padx=16)
     ttk.Button(head,text=L('重新扫描'),command=lambda:rescan()).pack(side='right')
     ttk.Button(head,text=tr('English','中文'),command=lambda:switch_language()).pack(side='right',padx=6)
     body = ttk.PanedWindow(root, orient='horizontal')
@@ -528,6 +528,8 @@ def gui(smoke=False):
     ttk.Button(data_tools,text=L('导入 Steam schema'),command=lambda:import_schema()).pack(side='left',padx=(0,4))
     ttk.Button(data_tools,text=L('联网读取 Steam 列表'),command=lambda:fetch()).pack(side='left')
     ttk.Button(data_tools,text=L('官方成就页'),command=lambda:open_page()).pack(side='left',padx=4)
+    ttk.Button(data_tools,text=tr('免安装 Steam 模式','Steam mode (no install)'),style='Accent.TButton',
+        command=lambda:open_steam()).pack(side='right')
 
     table_frame = ttk.Frame(right,style='Card.TFrame');table_frame.pack(fill='both',expand=True)
     tree = ttk.Treeview(table_frame,columns=('id','title','status','time','api'),show='headings',selectmode='extended')
@@ -704,6 +706,13 @@ def gui(smoke=False):
     def open_page():
         if current['game']:webbrowser.open(f'https://steamcommunity.com/stats/{current["game"].appid}/achievements/?l={tr("schinese","english")}')
 
+    def open_steam(smoke_window=False):
+        if not current['game']:return
+        from steam_mode_gui import open_steam_mode
+        steam_roots,_,_=roots()
+        return open_steam_mode(root,current['game'],steam_roots,current['rows'],
+            len(current['locations']),lambda data:BinaryVDF(data).object(),smoke_window)
+
     def add_plan():
         if current['data'] is None:messagebox.showwarning(L('缺少缓存'),L('先读取可验证的 .spool 文件。'));return
         try:
@@ -761,6 +770,8 @@ def gui(smoke=False):
         def finish():
             load_game(preferred)
             print(f'GUI smoke: {preferred.appid}; {len(current["rows"])} rows; {len(current["records"])} local ids')
+            steam_window=open_steam(True)
+            if steam_window:steam_window.destroy()
             root.destroy()
         root.after(100,finish)
     root.mainloop()
@@ -772,7 +783,29 @@ def main():
     parser.add_argument('--seed',action='store_true',help='将本地 Steam schema 的公开成就定义导出到项目目录')
     parser.add_argument('--lang',choices=('auto','zh','en'),default='auto',help='UI language')
     parser.add_argument('--smoke',action='store_true',help='隐藏窗口初始化检查并退出')
+    parser.add_argument('--steam-worker',nargs=2,metavar=('REQUEST','RESPONSE'),help=argparse.SUPPRESS)
+    parser.add_argument('--steam-diagnose',type=int,metavar='APPID',help='Steam local diagnostic; no session or account changes')
     args=parser.parse_args()
+    if args.steam_worker:
+        import steam_bridge as bridge
+        steam_roots,_,_=roots()
+        request,response=map(Path,args.steam_worker)
+        bridge.run_worker(request,response,steam_roots,lambda data:BinaryVDF(data).object())
+        return
+    if args.steam_diagnose is not None:
+        import steam_bridge as bridge
+        if args.steam_diagnose not in bridge.APP_IDS:parser.error('Unsupported AppID')
+        steam_roots,_,_=roots()
+        _,source=bridge.suggested_account(steam_roots)
+        perms=bridge.local_permissions(args.steam_diagnose,steam_roots,lambda data:BinaryVDF(data).object())
+        print(json.dumps({'appid':args.steam_diagnose,'account_detection':source,
+            'local_accounts':len({r['steamid'] for root in steam_roots for r in bridge.login_accounts(root)}),
+            'installed':bridge.installed(args.steam_diagnose,steam_roots),
+            'schema_entries':len(perms),'protected':sum(v>0 for v in perms.values()),
+            'client_writable':sum(v==0 for v in perms.values()),
+            'unknown':sum(v<0 for v in perms.values()),'runtime_verified':bridge.find_runtime(steam_roots) is not None,
+            'session_opened':False},indent=2))
+        return
     lang=args.lang
     if lang=='auto':
         try:

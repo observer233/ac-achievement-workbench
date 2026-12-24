@@ -14,6 +14,18 @@
 
 它不依赖游戏进程注入，也不需要登录账号。项目的目标是把过去需要手动分析二进制缓存的操作，整理为可检查、可预览、可备份的桌面工作流。
 
+## v0.3.0-beta 新增：免安装 Steam 模式
+
+[完整免安装模式图文教程](docs/tutorials/v0.3.0-beta/guide.zh-CN.md) · [最新发布页](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.0-beta)
+
+选中未安装的游戏，点击「免安装 Steam 模式」。窗口识别本机历史登录 SteamID64、显示安装状态及成就权限；主动确认短时会话后核对真实登录账号、AppID、在线状态与许可证，尝试读取 Steam 实际成就。只有已确认未解锁且权限为 0 的成就才允许提交。受保护及未知权限禁止提交，不分发 Valve DLL。
+
+**英灵殿：** 已检查的本机 schema 包含 94 项受保护成就，新增 93、94 权限均为 2，无法通过本模式直接提交。没有经验证的 Ubisoft 免安装同步机制。下文 v0.2.0 八步教程仍适用于原缓存模式。真实线上会话、解锁与同步未验证。
+
+![免安装模式入口](docs/tutorials/v0.3.0-beta/02-mode.png)
+
+![英灵殿权限说明](docs/tutorials/v0.3.0-beta/04-permissions.png)
+
 ## 下载版本
 
 | 格式 | 适用情况 |
@@ -37,7 +49,7 @@
 
 ## 使用方法
 
-1. 在 [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.2.0-beta) 下载 Windows x64 EXE，双击运行。
+1. 在 [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.0-beta) 下载 Windows x64 EXE，双击运行。
 2. 正常启动一次目标游戏并退出客户端，扫描、选择正确账号的成就缓存。
 3. 仅选择一项，确认 Steam 名称与 Ubisoft ID 的实际对应关系。
 4. 输入本地时间，添加计划；单项间隔设为 0。
@@ -56,7 +68,7 @@
 ## 构建和测试
 
 ```powershell
-py -3.12 -m unittest -v test_workbench.py
+py -3.12 -m unittest -v test_workbench.py test_steam_bridge.py
 py -3.12 ac_workbench.py --lang zh
 py -3.12 -m pip install -r requirements-build.txt
 py -3.12 build_release.py

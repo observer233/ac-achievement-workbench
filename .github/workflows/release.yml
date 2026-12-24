@@ -17,22 +17,24 @@ jobs:
           python-version: '3.12'
           architecture: 'x64'
       - run: python -m pip install -r requirements-build.txt
-      - run: python -m unittest -v test_workbench.py
+      - run: python -m unittest -v test_workbench.py test_steam_bridge.py
       - run: python build_release.py
       - uses: actions/upload-artifact@v4
         with:
           name: AC-Achievement-Workbench-windows
           path: dist/*
   publish:
-    if: startsWith(github.ref, 'refs/tags/v') && github.event_name == 'push'
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Release v0.3.0-beta Steam diagnostics'))
     needs: build
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      RELEASE_TAG: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v0.3.0-beta' }}
     steps:
       - uses: actions/checkout@v4
       - name: Validate illustrated release notes
-        run: python3 docs/prepare_release_notes.py "$GITHUB_REF_NAME" "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/release-notes.md"
+        run: python3 docs/prepare_release_notes.py "$RELEASE_TAG" "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/release-notes.md"
       - uses: actions/download-artifact@v4
         with:
           name: AC-Achievement-Workbench-windows
@@ -43,5 +45,7 @@ jobs:
         run: |
           set -euo pipefail
           flags=()
-          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
-          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME · Windows" "${flags[@]}" --notes-file "$RUNNER_TEMP/release-notes.md"
+          if [[ "$RELEASE_TAG" == *-* ]]; then flags+=(--prerelease); fi
+          (cd dist && sha256sum --check SHA256SUMS.txt)
+          gh release create "$RELEASE_TAG" dist/* --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --title "$RELEASE_TAG · Windows" "${flags[@]}" --notes-file "$RUNNER_TEMP/release-notes.md"
+          gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json tagName,assets,isPrerelease,url

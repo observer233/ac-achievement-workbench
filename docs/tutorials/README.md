@@ -10,3 +10,5 @@ Each new tagged release must include `docs/releases/<tag>.md` and at least two v
 Initial tutorial: [v0.2.0-beta](../releases/v0.2.0-beta.md).
 
 Full initial guides: [English](v0.2.0-beta/guide.en.md) · [简体中文](v0.2.0-beta/guide.zh-CN.md).
+
+Steam mode: [v0.3.0-beta English guide](v0.3.0-beta/guide.en.md) · [简体中文](v0.3.0-beta/guide.zh-CN.md).

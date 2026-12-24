@@ -16,6 +16,18 @@ The translations explain the project and quick start; the current app interface 
 
 AC Achievement Workbench helps inspect local achievement records, compare them with Steam's achievement definitions and prepare explicit timestamp-editing plans. It is designed for researchers, modding enthusiasts and players investigating local achievement-cache issues. It is an independent community project, not affiliated with Valve or Ubisoft.
 
+## New in v0.3.0-beta: Steam mode without game installation
+
+[Complete illustrated Steam-mode guide](docs/tutorials/v0.3.0-beta/guide.en.md) · [Latest release](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.0-beta)
+
+Select an uninstalled title and click **Steam mode (no install)**. The separate dialog detects local SteamID64 records, checks the actual logged-in account and license in an opt-in isolated Steamworks session, reads live status when available and exposes local schema permissions. Only verified locked client-writable entries can be submitted; protected/unknown definitions are blocked. No Valve DLL is redistributed.
+
+**Valhalla:** the inspected schema had 94 protected achievements, including new entries 93 and 94 (permission 2). The experimental mode does not unlock them or emulate Ubisoft Connect. The below v0.2.0 tutorial remains applicable to the local-cache workflow. Real online session and server-side unlock remain unverified.
+
+![Steam mode entry](docs/tutorials/v0.3.0-beta/02-mode.png)
+
+![Valhalla permissions](docs/tutorials/v0.3.0-beta/04-permissions.png)
+
 ## Downloads
 
 Choose the format that fits your workflow. Download only from this repository's [Releases](../../releases) and verify the published SHA-256 checksums.
@@ -41,7 +53,7 @@ Choose the format that fits your workflow. Download only from this repository's 
 
 ## Quick start
 
-1. Download the Windows x64 EXE from [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.2.0-beta) and run it.
+1. Download the Windows x64 EXE from [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.0-beta) and run it.
 2. Launch the target game normally once, exit the clients, scan and select the correct account's achievement cache.
 3. Select one achievement and verify its actual Steam-to-Ubisoft ID mapping.
 4. Enter the local timestamp and add a plan; use interval 0 for a single entry.
@@ -62,7 +74,7 @@ Only candidate mappings with known numeric formats are prefilled, and they requi
 ## Build and test
 
 ```powershell
-py -3.12 -m unittest -v test_workbench.py
+py -3.12 -m unittest -v test_workbench.py test_steam_bridge.py
 py -3.12 ac_workbench.py --lang en
 py -3.12 ac_workbench.py --lang zh
 ```
