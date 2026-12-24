@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">AC Achievement Workbench</title><desc id="desc">Original project banner for a local achievement-cache desktop workbench.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#243e56"/></linearGradient></defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#8ac6db" stroke-width="4"><rect x="70" y="78" width="126" height="126" rx="22"/><path d="M101 124h64M101 145h64M101 166h40"/><circle cx="178" cy="190" r="30" fill="#182a3c" stroke="#70dbb0"/><path d="m163 190 10 10 20-24" stroke="#70dbb0" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif"><text x="235" y="100" font-size="21" font-weight="600" letter-spacing="4" fill="#9dc8db">LOCAL-FIRST DESKTOP TOOL</text><text x="235" y="158" font-size="52" font-weight="700" fill="#f4f9fd">AC Achievement Workbench</text><text x="238" y="199" font-size="23" fill="#c6d8e3">Inspect • preview • back up achievement caches</text>
+  <g font-size="17" fill="#f1f7fb"><rect x="238" y="249" width="210" height="55" rx="13" fill="#304d63"/><text x="258" y="284">21 game entries</text><rect x="461" y="249" width="220" height="55" rx="13" fill="#304d63"/><text x="483" y="284">929 public ID entries</text><rect x="694" y="249" width="230" height="55" rx="13" fill="#304d63"/><text x="716" y="284">Windows x64 · Beta</text></g></g>
+</svg>

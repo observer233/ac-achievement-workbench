@@ -1,0 +1,28 @@
+name: Bug or compatibility report
+description: Report an unsupported record format, local scan problem, or candidate mapping discrepancy.
+title: "[Compatibility] "
+body:
+  - type: input
+    attributes:
+      label: Game / Steam AppID
+      placeholder: Shadows / 3159330
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Workbench version and operating system
+      placeholder: 0.2.0 / Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and observed behavior
+      description: Include a minimal explanation. Do not attach real saves, account IDs, credentials or private paths.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed private identifiers and did not attach real player cache/save files or authentication data.
+          required: true
