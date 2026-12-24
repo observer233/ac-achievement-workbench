@@ -30,6 +30,9 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+      - name: Validate illustrated release notes
+        run: python3 docs/prepare_release_notes.py "$GITHUB_REF_NAME" "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/release-notes.md"
       - uses: actions/download-artifact@v4
         with:
           name: AC-Achievement-Workbench-windows
@@ -38,4 +41,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" dist/* --repo "$GITHUB_REPOSITORY" --title "${GITHUB_REF_NAME} · Windows preview" --prerelease --generate-notes
+          set -euo pipefail
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME · Windows" "${flags[@]}" --notes-file "$RUNNER_TEMP/release-notes.md"

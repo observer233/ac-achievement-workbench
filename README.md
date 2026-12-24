@@ -4,7 +4,15 @@
 
 **A local-first desktop workbench for Assassin's Creed achievement caches on Steam / Ubisoft Connect.**
 
-[简体中文](README.zh-CN.md) · [Compatibility matrix](docs/compatibility.md) · [Releases](../../releases) · [Report an issue](../../issues/new/choose)
+[**Download**](https://github.com/observer233/ac-achievement-workbench/releases) · [Compatibility matrix](docs/compatibility.md) · [Illustrated tutorial](#illustrated-tutorial) · [Report an issue](https://github.com/observer233/ac-achievement-workbench/issues/new/choose)
+
+**Read about the project in your language:**
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](docs/languages/README.zh-TW.md) · [日本語](docs/languages/README.ja.md) · [한국어](docs/languages/README.ko.md) · [Français](docs/languages/README.fr.md)
+
+[Deutsch](docs/languages/README.de.md) · [Español](docs/languages/README.es.md) · [Português (Brasil)](docs/languages/README.pt-BR.md) · [Русский](docs/languages/README.ru.md) · [Italiano](docs/languages/README.it.md) · [Türkçe](docs/languages/README.tr.md)
+
+The translations explain the project and quick start; the current app interface supports English and Simplified Chinese.
 
 AC Achievement Workbench helps inspect local achievement records, compare them with Steam's achievement definitions and prepare explicit timestamp-editing plans. It is designed for researchers, modding enthusiasts and players investigating local achievement-cache issues. It is an independent community project, not affiliated with Valve or Ubisoft.
 
@@ -77,3 +85,23 @@ If you discover a mapping discrepancy or an unsupported record format, please fi
 ## License
 
 The workbench's original source code is available under the [MIT License](LICENSE). Assassin's Creed, Steam and Ubisoft are trademarks of their respective owners. Their assets, services and intellectual property are not licensed by this project.
+
+## Illustrated tutorial
+
+Version **v0.2.0-beta**. These bilingual operation diagrams reproduce the real control names but use illustrative data, not live account screenshots. See the [versioned release notes](docs/releases/v0.2.0-beta.md) for the corresponding update.
+
+### 1. Download and choose a package
+
+![Download formats: EXE, MSI, portable ZIP, source ZIP; verify checksums](docs/tutorials/v0.2.0-beta/01-download.png)
+
+### 2. Discover games and inspect caches
+
+![Select a game and candidate cache with Rescan, Select .spool and Save folders](docs/tutorials/v0.2.0-beta/02-discover.png)
+
+### 3. Verify mappings and prepare a local timestamp plan
+
+![Inspect candidate IDs, local records, time and interval; add a plan only after checking mappings](docs/tutorials/v0.2.0-beta/03-plan.png)
+
+### 4. Preview and export a copy
+
+![Preview and export creates a separate cache copy, original backup and SHA-256 manifest](docs/tutorials/v0.2.0-beta/04-export.png)

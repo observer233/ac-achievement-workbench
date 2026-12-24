@@ -1,0 +1,43 @@
+name: Publish illustrated release notes
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-docs.yml']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag with versioned illustrated notes
+        required: true
+        default: v0.2.0-beta
+        type: string
+permissions:
+  contents: write
+jobs:
+  notes:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Add multilingual guides and versioned tutorials'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag || 'v0.2.0-beta' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare commit-pinned multilingual notes and check images
+        run: python3 docs/prepare_release_notes.py "$TAG" "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/release-notes.md"
+      - name: Update existing release description only and verify unchanged assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,assets,isDraft,isPrerelease > before.json
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file "$RUNNER_TEMP/release-notes.md"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,assets,isDraft,isPrerelease,body,url > after.json
+          python3 - "$RUNNER_TEMP/release-notes.md" <<'PY'
+          import json, pathlib, sys
+          old = json.load(open('before.json', encoding='utf-8'))
+          new = json.load(open('after.json', encoding='utf-8'))
+          assert all(old[k] == new[k] for k in ('tagName', 'isDraft', 'isPrerelease'))
+          def stable_assets(release):
+              return sorted((a['name'], a['size'], a.get('id', ''), a.get('digest', '')) for a in release['assets'])
+          assert stable_assets(old) == stable_assets(new)
+          assert new['body'].strip() == pathlib.Path(sys.argv[1]).read_text(encoding='utf-8').strip()
+          print('Verified unchanged release assets and new description:', new['url'])
+          PY

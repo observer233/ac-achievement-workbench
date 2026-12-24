@@ -16,8 +16,15 @@ SOURCE_FILES=(
     'README.md','README.zh-CN.md','LICENSE','CHANGELOG.md','CONTRIBUTING.md',
     'requirements-build.txt','build_release.py','package_msi.py','run.cmd',
     '.gitignore','docs/compatibility.md','docs/brand.svg',
-    '.github/workflows/release.yml','.github/ISSUE_TEMPLATE/bug_report.yml',
+    '.github/workflows/release.yml','.github/workflows/release-docs.yml','.github/ISSUE_TEMPLATE/bug_report.yml',
+    'docs/generate_tutorials.ps1','docs/prepare_release_notes.py','docs/tutorials/README.md',
 )
+
+# Versioned documentation is part of the offline source distribution. Keep the
+# allowed locations and file types narrow to avoid packaging private user data.
+DOCUMENTATION_FILES = tuple(p.relative_to(ROOT).as_posix() for pattern in (
+    'docs/languages/README.*.md', 'docs/releases/*.md', 'docs/tutorials/v*/*.png'
+) for p in sorted(ROOT.glob(pattern)) if p.is_file() and not p.is_symlink())
 
 def make_zip(target:Path, pairs):
     with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED) as z:
@@ -30,7 +37,7 @@ def main():
     dist=ROOT/'dist';dist.mkdir(exist_ok=True)
     label=f'AC-Achievement-Workbench-v{VERSION}'
     source=dist/f'{label}-source.zip'
-    make_zip(source,((ROOT/name,f'{label}-source/{name}') for name in SOURCE_FILES))
+    make_zip(source,((ROOT/name,f'{label}-source/{name}') for name in (*SOURCE_FILES, *DOCUMENTATION_FILES)))
     artifacts=[source]
     if not a.source_only:
         if os.name!='nt':raise RuntimeError('Windows EXE and MSI must be built on Windows.')

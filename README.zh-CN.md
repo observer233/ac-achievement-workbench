@@ -4,7 +4,13 @@
 
 **面向 Steam / Ubisoft Connect 的本地成就缓存检查与编辑工具。**
 
-[English](README.md) · [适配矩阵](docs/compatibility.md) · [下载](../../releases) · [反馈问题](../../issues/new/choose)
+[**下载**](https://github.com/observer233/ac-achievement-workbench/releases) · [适配矩阵](docs/compatibility.md) · [图文教程](#图文教程) · [反馈问题](https://github.com/observer233/ac-achievement-workbench/issues/new/choose)
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](docs/languages/README.zh-TW.md) · [日本語](docs/languages/README.ja.md) · [한국어](docs/languages/README.ko.md) · [Français](docs/languages/README.fr.md)
+
+[Deutsch](docs/languages/README.de.md) · [Español](docs/languages/README.es.md) · [Português (Brasil)](docs/languages/README.pt-BR.md) · [Русский](docs/languages/README.ru.md) · [Italiano](docs/languages/README.it.md) · [Türkçe](docs/languages/README.tr.md)
+
+以上为项目介绍与入门说明的多语言版本；目前软件界面支持简体中文、英文两种语言。
 
 它不依赖游戏进程注入，也不需要登录账号。项目的目标是把过去需要手动分析二进制缓存的操作，整理为可检查、可预览、可备份的桌面工作流。
 
@@ -58,3 +64,23 @@ py -3.12 build_release.py
 原创代码采用 [MIT 许可证](LICENSE)。项目与 Ubisoft、Valve 无关，相关商标归各自权利人。原始技术参考及 Steam、Ubisoft 文档详见 [英文说明](README.md#sources-and-acknowledgments)。
 
 欢迎帮助完善兼容性，但提交问题时不要上传真实存档、账号 ID、登录信息或私人路径。
+
+## 图文教程
+
+对应 **v0.2.0-beta**。以下为使用真实控件名称绘制的中英双语操作示意图，其中游戏缓存、记录及时间均为示例，不是真实账号的截图。查看[版本更新说明](docs/releases/v0.2.0-beta.md)。
+
+### 1. 下载并选择发行格式
+
+![四种发行格式及校验提示](docs/tutorials/v0.2.0-beta/01-download.png)
+
+### 2. 搜索游戏与选择缓存
+
+![重新扫描、选择游戏、选择候选缓存与查看存档](docs/tutorials/v0.2.0-beta/02-discover.png)
+
+### 3. 核对编号并规划本地时间
+
+![核对候选 Ubisoft 成就编号，设置本地时间和间隔](docs/tutorials/v0.2.0-beta/03-plan.png)
+
+### 4. 预览、导出和备份
+
+![导出独立副本、原始备份以及校验清单](docs/tutorials/v0.2.0-beta/04-export.png)
