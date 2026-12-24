@@ -1,0 +1,44 @@
+# Promote the already successful Windows CI artifact to the first public beta.
+# The fixed run ID and commit pin this release to the previously tested source.
+name: Publish verified first beta
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-first-beta.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.event.head_commit.message == 'Publish verified v0.2.0-beta artifacts'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: '51500501118'
+      SOURCE_SHA: c3f9cbe6f32a49b290930e3bf403c641c6c7b925
+      TAG: v0.2.0-beta
+    steps:
+      - name: Validate the successful Windows build and download its artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          run="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID")"
+          jq -e --arg sha "$SOURCE_SHA" '.head_sha == $sha and .status == "completed" and .conclusion == "success"' <<< "$run"
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name AC-Achievement-Workbench-windows --dir dist
+          cd dist
+          sha256sum --check SHA256SUMS.txt
+          test "$(find . -maxdepth 1 -type f | wc -l)" -eq 5
+          for f in AC-Achievement-Workbench-v0.2.0-source.zip AC-Achievement-Workbench-v0.2.0-windows-x64.exe AC-Achievement-Workbench-v0.2.0-windows-x64-portable.zip AC-Achievement-Workbench-v0.2.0-windows-x64.msi SHA256SUMS.txt; do
+            test -s "$f"
+          done
+      - name: Publish and verify the public prerelease
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --target "$SOURCE_SHA" --title "v0.2.0-beta - Windows preview" --prerelease --notes "Initial public beta. Includes standalone EXE, portable ZIP, MSI installer, source ZIP and SHA-256 checksums. Local cache changes, per-game mapping and Steam/Ubisoft synchronization are not fully verified; review the compatibility notes."
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,tagName,isPrerelease,isDraft,assets > release.json
+          jq -e --arg tag "$TAG" '.tagName == $tag and .isPrerelease and (.isDraft | not) and ([.assets[].name] | sort) == (["AC-Achievement-Workbench-v0.2.0-source.zip","AC-Achievement-Workbench-v0.2.0-windows-x64.exe","AC-Achievement-Workbench-v0.2.0-windows-x64-portable.zip","AC-Achievement-Workbench-v0.2.0-windows-x64.msi","SHA256SUMS.txt"] | sort)' release.json
+          jq '{url,tagName,isPrerelease,isDraft,assets: [.assets[] | {name,size,downloadUrl}]}' release.json
