@@ -37,10 +37,15 @@
 
 ## 使用方法
 
-1. 打开程序，从左侧选择游戏。默认启动仅扫描，不修改任何内容。
-2. 核对该游戏对应的缓存与成就候选编号；Steam 内部编号并不必然等同于 Ubisoft 编号。
-3. 选择要编辑的本地记录，填写 `YYYY-MM-DD HH:MM:SS` 格式的时间。批量操作可设置以秒为单位的间隔。
-4. 加入计划并检查预览，建议先导出独立副本。所有本地修改前均生成备份。
+1. 在 [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.2.0-beta) 下载 Windows x64 EXE，双击运行。
+2. 正常启动一次目标游戏并退出客户端，扫描、选择正确账号的成就缓存。
+3. 仅选择一项，确认 Steam 名称与 Ubisoft ID 的实际对应关系。
+4. 输入本地时间，添加计划；单项间隔设为 0。
+5. 核对计划、预览并导出副本，保留原始备份。
+6. 选择「备份并写入选中缓存」，确认回读状态。写入本地不是 Steam 解锁。
+7. 正常启动同一游戏，独立检查 Steam 成就页是否实际解锁。
+
+[查看逐步图文教程及故障排查](docs/tutorials/v0.2.0-beta/guide.zh-CN.md)。
 
 ## 必须了解的限制
 
@@ -67,20 +72,39 @@ py -3.12 build_release.py
 
 ## 图文教程
 
-对应 **v0.2.0-beta**。以下为使用真实控件名称绘制的中英双语操作示意图，其中游戏缓存、记录及时间均为示例，不是真实账号的截图。查看[版本更新说明](docs/releases/v0.2.0-beta.md)。
+**[从下载到验证一项成就：完整中文图文教程](docs/tutorials/v0.2.0-beta/guide.zh-CN.md)**（八个步骤、每步配图、常见问题及恢复方法）。
 
-### 1. 下载并选择发行格式
+对应 v0.2.0-beta。下图使用真实按钮名称、合成数据；不是成功激活 Steam 账号成就的实拍。关键区别：添加计划、导出副本都不改原缓存，只有备份并写入才执行本地变更。最终线上状态必须独立验证。
 
-![四种发行格式及校验提示](docs/tutorials/v0.2.0-beta/01-download.png)
+### 第 1 步：下载并运行
 
-### 2. 搜索游戏与选择缓存
+![Download the EXE / 下载程序](docs/tutorials/v0.2.0-beta/01-download.png)
 
-![重新扫描、选择游戏、选择候选缓存与查看存档](docs/tutorials/v0.2.0-beta/02-discover.png)
+### 第 2 步：确保游戏、账号和缓存确实存在
 
-### 3. 核对编号并规划本地时间
+![Prepare the game and linked account / 准备游戏及绑定账号](docs/tutorials/v0.2.0-beta/02-prepare.png)
 
-![核对候选 Ubisoft 成就编号，设置本地时间和间隔](docs/tutorials/v0.2.0-beta/03-plan.png)
+### 第 3 步：选择游戏和真正的成就缓存
 
-### 4. 预览、导出和备份
+![Find the actual cache / 找到正确的成就缓存](docs/tutorials/v0.2.0-beta/03-discover.png)
 
-![导出独立副本、原始备份以及校验清单](docs/tutorials/v0.2.0-beta/04-export.png)
+### 第 4 步：确定一条成就，并核对其映射
+
+![Select and verify one achievement / 筛选并核对一项成就](docs/tutorials/v0.2.0-beta/04-select.png)
+
+### 第 5 步：设置时间并加入计划
+
+![Set time and add a plan / 设置时间并加入计划](docs/tutorials/v0.2.0-beta/05-plan.png)
+
+### 第 6 步：先导出一次，确认记录和备份
+
+![Preview and back up / 预览与备份](docs/tutorials/v0.2.0-beta/06-export.png)
+
+### 第 7 步：将计划写入正确的本地缓存
+
+![Apply and verify the local write / 写入本地缓存并回读](docs/tutorials/v0.2.0-beta/07-write.png)
+
+### 第 8 步：检查是否真正激活到 Steam 账号
+
+![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
+

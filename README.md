@@ -41,11 +41,15 @@ Choose the format that fits your workflow. Download only from this repository's 
 
 ## Quick start
 
-1. Run the standalone application or install the MSI. No administrator access is requested by the program itself.
-2. Select a game. The program identifies candidate local Ubisoft cache files and Steam definitions; it does not automatically modify either.
-3. Review the candidate Ubisoft ID mapping. A Steam API-name suffix is **not** proof of a matching Ubisoft ID.
-4. Select entries, choose local time using `YYYY-MM-DD HH:MM:SS`, and add a plan. Set an interval for batch timestamps if desired.
-5. Use **Preview & export copy** before considering a direct apply. Review the backup and manifest.
+1. Download the Windows x64 EXE from [Releases](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.2.0-beta) and run it.
+2. Launch the target game normally once, exit the clients, scan and select the correct account's achievement cache.
+3. Select one achievement and verify its actual Steam-to-Ubisoft ID mapping.
+4. Enter the local timestamp and add a plan; use interval 0 for a single entry.
+5. Preview and export a separate copy; retain the original backup.
+6. Use **Back up & apply to cache** and verify local readback. Local writing is not a Steam unlock.
+7. Launch the same game normally, and check the actual Steam achievement status independently.
+
+[Read the full illustrated walkthrough and troubleshooting guide](docs/tutorials/v0.2.0-beta/guide.en.md).
 
 The app does not alter the operating-system clock, inject into game processes, install hooks, request Steam or Ubisoft passwords, or automatically contact either service with local account data.
 
@@ -88,20 +92,39 @@ The workbench's original source code is available under the [MIT License](LICENS
 
 ## Illustrated tutorial
 
-Version **v0.2.0-beta**. These bilingual operation diagrams reproduce the real control names but use illustrative data, not live account screenshots. See the [versioned release notes](docs/releases/v0.2.0-beta.md) for the corresponding update.
+**[From download to checking one achievement: full walkthrough](docs/tutorials/v0.2.0-beta/guide.en.md)** (eight steps with illustrations, expected results and troubleshooting).
 
-### 1. Download and choose a package
+Version v0.2.0-beta. The diagrams use actual button names and synthetic data, not screenshots of a successful Steam account unlock. Adding a plan and exporting a copy leave the original unchanged; only direct local apply writes the cache. Online status must be verified independently.
 
-![Download formats: EXE, MSI, portable ZIP, source ZIP; verify checksums](docs/tutorials/v0.2.0-beta/01-download.png)
+### 1. Download and run
 
-### 2. Discover games and inspect caches
+![Download the EXE / 下载程序](docs/tutorials/v0.2.0-beta/01-download.png)
 
-![Select a game and candidate cache with Rescan, Select .spool and Save folders](docs/tutorials/v0.2.0-beta/02-discover.png)
+### 2. Prepare the game, account and existing cache
 
-### 3. Verify mappings and prepare a local timestamp plan
+![Prepare the game and linked account / 准备游戏及绑定账号](docs/tutorials/v0.2.0-beta/02-prepare.png)
 
-![Inspect candidate IDs, local records, time and interval; add a plan only after checking mappings](docs/tutorials/v0.2.0-beta/03-plan.png)
+### 3. Select the game and actual achievement cache
 
-### 4. Preview and export a copy
+![Find the actual cache / 找到正确的成就缓存](docs/tutorials/v0.2.0-beta/03-discover.png)
 
-![Preview and export creates a separate cache copy, original backup and SHA-256 manifest](docs/tutorials/v0.2.0-beta/04-export.png)
+### 4. Select one record and verify its mapping
+
+![Select and verify one achievement / 筛选并核对一项成就](docs/tutorials/v0.2.0-beta/04-select.png)
+
+### 5. Enter the time and create a plan
+
+![Set time and add a plan / 设置时间并加入计划](docs/tutorials/v0.2.0-beta/05-plan.png)
+
+### 6. Export a preview and check the original backup
+
+![Preview and back up / 预览与备份](docs/tutorials/v0.2.0-beta/06-export.png)
+
+### 7. Apply the plan to the correct local cache
+
+![Apply and verify the local write / 写入本地缓存并回读](docs/tutorials/v0.2.0-beta/07-write.png)
+
+### 8. Check whether Steam actually unlocked the achievement
+
+![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
+

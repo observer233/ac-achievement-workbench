@@ -2,7 +2,10 @@ name: Publish illustrated release notes
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/release-docs.yml']
+    paths:
+      - '.github/workflows/release-docs.yml'
+      - 'docs/releases/v0.2.0-beta.md'
+      - 'docs/tutorials/v0.2.0-beta/**'
   workflow_dispatch:
     inputs:
       tag:
@@ -14,7 +17,6 @@ permissions:
   contents: write
 jobs:
   notes:
-    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Add multilingual guides and versioned tutorials'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}

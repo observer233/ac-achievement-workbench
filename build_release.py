@@ -23,7 +23,7 @@ SOURCE_FILES=(
 # Versioned documentation is part of the offline source distribution. Keep the
 # allowed locations and file types narrow to avoid packaging private user data.
 DOCUMENTATION_FILES = tuple(p.relative_to(ROOT).as_posix() for pattern in (
-    'docs/languages/README.*.md', 'docs/releases/*.md', 'docs/tutorials/v*/*.png'
+    'docs/languages/README.*.md', 'docs/releases/*.md', 'docs/tutorials/v*/*.png', 'docs/tutorials/v*/guide.*.md'
 ) for p in sorted(ROOT.glob(pattern)) if p.is_file() and not p.is_symlink())
 
 def make_zip(target:Path, pairs):
