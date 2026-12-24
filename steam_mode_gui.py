@@ -174,11 +174,27 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
             return result
         start_job("apply",submit)
 
+    def show_failure(reason):
+        reason=str(reason)
+        hint=tr("请保留下面的完整错误信息。","Keep the full error below.")
+        for key,zh,en in [
+            ("user changed","所选 SteamID 与实际登录账号不一致。请重新选择当前账号。","Select the currently signed-in SteamID."),
+            ("initialization","请确认 Steam 在线、工具与 Steam 使用相同 Windows 用户和权限。若仍失败，未安装游戏的会话可能不可用。","Check Steam online status and matching Windows privileges. Uninstalled sessions may be unavailable."),
+            ("license","请检查当前账号是否拥有该 Steam 版本。","Check the Steam license for this edition."),
+            ("runtime","请重新选择本机签名有效的兼容运行库。","Choose a compatible signed local runtime."),
+            ("stats","未收到有效成就数据。请先打开 Steam 个人成就页核实。","Check the Steam achievement page before retrying."),
+            ("offline","请先登录 Steam 并切换至在线模式。","Sign in and switch Steam to online mode.")]:
+            if key in reason.lower():
+                hint=tr(zh,en)
+                break
+        session_status.set(hint)
+        messagebox.showerror(tr("Steam 会话失败","Steam session failed"),hint+"\n\n"+reason,parent=win)
+
     def use_result(result):
         if not result.get("ok"):
             state.update(live=False,account=None)
             state["rows"]=[dict(r,unlocked=None,timestamp=None) for r in state["rows"]]
-            session_status.set(tr("Steam 会话未确认：","Steam session not confirmed: ")+str(result.get("error","Unknown error")))
+            show_failure(result.get("error","Unknown error"))
             render();return False
         if result.get("steamid")!=display_account.get(account.get()) or result.get("appid")!=game.appid:
             state.update(live=False,account=None);session_status.set(tr("账号或游戏已改变，请重新读取。","Account or game changed; read again."));render();return False
@@ -193,7 +209,7 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
             return
         state["busy"]=False
         if error:
-            session_status.set(error)
+            show_failure(error)
         elif kind=="runtime":
             state["sdk"]=result
             runtime.set(tr("已找到 Valve 签名 Steamworks 运行库（不分发 DLL）。","Valve-signed Steamworks runtime found (DLL is not distributed).") if result else

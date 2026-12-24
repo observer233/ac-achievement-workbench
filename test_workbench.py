@@ -78,3 +78,22 @@ class CatalogTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main(verbosity=2)
+
+class SyncObservationTests(unittest.TestCase):
+    def test_observe(self):
+        import sync_watch as w, ac_workbench as ac
+        from pathlib import Path
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            p=Path(folder)/'7013.spool'
+            def read(): return w.snapshot(p,ac.parse_spool)
+            self.assertEqual(read()[0],'missing')
+            p.write_bytes(b'bad')
+            self.assertEqual(read()[0],'invalid')
+            p.write_bytes(ac.build_spool(b'',{93:100,94:101}))
+            old=read()
+            self.assertEqual(old,read())
+            data=ac.build_spool(b'',{93:102,95:103})
+            p.write_bytes(data)
+            self.assertEqual(w.changes(old[2],read()[2]),([95],[94],[93]))
+            self.assertEqual(p.read_bytes(),data)

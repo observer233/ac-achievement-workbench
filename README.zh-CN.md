@@ -120,3 +120,7 @@ py -3.12 build_release.py
 
 ![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
 
+
+## 实验性同步（开发分支）
+
+Steam 版英灵殿可在同步诊断中尝试通过本机已签名的 Ubisoft Connect SDK 启动并退出会话；不需要游戏本体即可尝试 SDK 调用，但真实服务器同步尚未验证。请参阅 [实验教程与限制](docs/ubisoft-sync.md)。

@@ -524,6 +524,8 @@ def gui(smoke=False):
     ttk.Entry(tools,textvariable=query,width=23).pack(side='left')
     ttk.Checkbutton(tools,text=L('仅未记录'),variable=only_locked,command=lambda:render_rows()).pack(side='left',padx=6)
     ttk.Button(tools,text=L('选择全部未记录'),command=lambda:select_locked()).pack(side='left')
+    from sync_watch import monitor
+    ttk.Button(tools,text=tr('同步诊断','Sync diagnostics'),command=lambda:monitor(root,current['game'],current['spool'],parse_spool)).pack(side='right')
     data_tools=ttk.Frame(right,style='Card.TFrame');data_tools.pack(fill='x',pady=(0,8))
     ttk.Button(data_tools,text=L('导入 Steam schema'),command=lambda:import_schema()).pack(side='left',padx=(0,4))
     ttk.Button(data_tools,text=L('联网读取 Steam 列表'),command=lambda:fetch()).pack(side='left')
@@ -783,9 +785,15 @@ def main():
     parser.add_argument('--seed',action='store_true',help='将本地 Steam schema 的公开成就定义导出到项目目录')
     parser.add_argument('--lang',choices=('auto','zh','en'),default='auto',help='UI language')
     parser.add_argument('--smoke',action='store_true',help='隐藏窗口初始化检查并退出')
+    parser.add_argument('--ubi-worker',nargs=2,metavar=('REQUEST','RESPONSE'),help=argparse.SUPPRESS)
     parser.add_argument('--steam-worker',nargs=2,metavar=('REQUEST','RESPONSE'),help=argparse.SUPPRESS)
     parser.add_argument('--steam-diagnose',type=int,metavar='APPID',help='Steam local diagnostic; no session or account changes')
     args=parser.parse_args()
+    if args.ubi_worker:
+        import ubi_sync
+        _,ubi_roots,spool_roots=roots()
+        ubi_sync.run_worker(*args.ubi_worker,ubi_roots,spool_roots)
+        return
     if args.steam_worker:
         import steam_bridge as bridge
         steam_roots,_,_=roots()

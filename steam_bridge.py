@@ -234,7 +234,7 @@ def runtime_candidates(roots, max_dirs=4000):
     return sorted(set(out), key=mtime, reverse=True)
 
 
-def valve_signed(path: Path) -> bool:
+def publisher_signed(path: Path, publishers: tuple[str, ...]) -> bool:
     if os.name != "nt":
         return False
     # Native Windows Authenticode verification (no PowerShell or DLL execution).
@@ -282,12 +282,16 @@ def valve_signed(path: Path) -> bool:
             if not 1<n<1024:return False
             buf=C.create_unicode_buffer(n)
             if not name(c.contents.cert,4,0,None,buf,n):return False
-            return buf.value in ("Valve Corp.","Valve Corporation")
+            return buf.value.casefold() in {name.casefold() for name in publishers}
         finally:
             data.stateAction=2
             verify(None,C.byref(action),C.byref(data))
     except (OSError, ValueError, AttributeError, C.ArgumentError):
         return False
+
+
+def valve_signed(path: Path) -> bool:
+    return publisher_signed(path, ("Valve Corp.", "Valve Corporation"))
 
 
 def find_runtime(roots):
@@ -493,9 +497,9 @@ def run_session(appid, steamid, sdk, action="read", selected=()):
             "action":action,"selected":list(selected)}),encoding="utf-8")
         try:
             proc=subprocess.run([*entry,"--steam-worker",str(request),str(response)],
-                cwd=directory,timeout=90,creationflags=NO_WINDOW, capture_output=True)
+                cwd=directory,env=dict(os.environ,PYINSTALLER_RESET_ENVIRONMENT="1"),timeout=90,creationflags=NO_WINDOW, capture_output=True)
         except subprocess.TimeoutExpired:
             return {"ok":False,"error":"Steam session timed out. The result of any write is unknown; refresh before retrying."}
         if proc.returncode or not response.is_file():
-            return {"ok":False,"error":"Steam session exited unexpectedly. Refresh before attempting any write."}
+            return {"ok":False,"error":f"Worker exit {proc.returncode} (0x{proc.returncode & 0xffffffff:08X}), no valid response. Check Steam before retrying."}
         return json.loads(response.read_text(encoding="utf-8"))

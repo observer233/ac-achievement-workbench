@@ -13,7 +13,7 @@ from ac_workbench import VERSION
 ROOT=Path(__file__).resolve().parent
 SOURCE_FILES=(
     'ac_workbench.py','i18n.py','achievements.json','test_workbench.py',
-    'steam_bridge.py','steam_mode_gui.py','test_steam_bridge.py',
+    'sync_watch.py','ubi_sync.py','test_ubi_sync.py','docs/ubisoft-sync.md','steam_bridge.py','steam_mode_gui.py','test_steam_bridge.py',
     'README.md','README.zh-CN.md','LICENSE','CHANGELOG.md','CONTRIBUTING.md',
     'requirements-build.txt','build_release.py','package_msi.py','run.cmd',
     '.gitignore','docs/compatibility.md','docs/brand.svg',

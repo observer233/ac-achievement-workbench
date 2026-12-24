@@ -140,3 +140,7 @@ Version v0.2.0-beta. The diagrams use actual button names and synthetic data, no
 
 ![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
 
+
+## Experimental synchronization (development branch)
+
+For Steam Valhalla, Sync diagnostics can attempt a session using the installed signed Ubisoft Connect SDK, without requiring the game executable itself for the SDK call. Live server synchronization is unverified. See [experimental instructions and limitations](docs/ubisoft-sync.md).
