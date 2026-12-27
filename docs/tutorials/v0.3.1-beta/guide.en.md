@@ -1,6 +1,6 @@
 # Chinese achievement requirements: v0.3.1 preview
 
-1. From the preview branch select **Code → Download ZIP**, extract it and run `run.cmd` with Python 3.10+ for Windows. A new EXE/MSI has not been published from this preview branch.
+1. Open the [v0.3.1-beta release](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.1-beta), expand **Assets** and download `AC-Achievement-Workbench-v0.3.1-windows-x64.exe`, the MSI, or the portable ZIP (extract first). Verify SHA256SUMS.txt; these beta packages are unsigned.
 2. Switch to Chinese and click **Refresh all requirements** (更新全部成就要求) in the header. For one game, select the title then use **Fetch Steam catalog**. Confirm the public read-only request and wait; cached definitions remain available offline.
 
 ![Refresh requirements](01-refresh-requirements.png)

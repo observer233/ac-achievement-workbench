@@ -24,13 +24,13 @@ jobs:
           name: AC-Achievement-Workbench-windows
           path: dist/*
   publish:
-    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Release v0.3.0-beta Steam diagnostics'))
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Release v0.3.0-beta Steam diagnostics') || (github.ref == 'refs/heads/localization-preview' && github.event.head_commit.message == 'Publish v0.3.1-beta localization'))
     needs: build
     runs-on: ubuntu-latest
     permissions:
       contents: write
     env:
-      RELEASE_TAG: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v0.3.0-beta' }}
+      RELEASE_TAG: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || (github.ref == 'refs/heads/localization-preview' && 'v0.3.1-beta' || 'v0.3.0-beta') }}
     steps:
       - uses: actions/checkout@v4
       - name: Validate illustrated release notes

@@ -1,6 +1,6 @@
 # 中文成就要求：v0.3.1 测试版操作指南
 
-1. 在仓库的测试分支选择 Code → Download ZIP，解压后使用 Windows Python 3.10+ 双击 `run.cmd` 运行源码。正式 EXE/MSI 尚未在此测试分支发布。
+1. 打开 [v0.3.1-beta 发布页](https://github.com/observer233/ac-achievement-workbench/releases/tag/v0.3.1-beta)，展开 Assets，下载 `AC-Achievement-Workbench-v0.3.1-windows-x64.exe` 并双击运行，或下载 MSI 安装版/便携 ZIP（先解压）。测试包未签名，请核对同页 SHA256SUMS.txt。
 2. 切换到简体中文界面，点击顶部「更新全部成就要求」。如果只需一部，先选游戏，再点击「在线获取 Steam 列表」。确认只读公开查询并等待完成；下次启动会自动使用本地目录。
 
 ![更新要求](01-refresh-requirements.png)
