@@ -3,1670 +3,3055 @@
     {
       "api": "ACRevelations_Ach_12",
       "id": 12,
-      "title": "ACRevelations_Ach_12",
-      "description": ""
+      "title_en": "The Early Years",
+      "title_zh": "",
+      "description_en": "Complete Desmond Sequence 1.",
+      "description_zh": "完成戴斯蒙德序列 1。",
+      "description_source": "community-zh",
+      "title": "The Early Years",
+      "description": "完成戴斯蒙德序列 1。"
     },
     {
       "api": "ACRevelations_Ach_13",
       "id": 13,
-      "title": "ACRevelations_Ach_13",
-      "description": ""
+      "title_en": "Best Served Cold",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 1.",
+      "description_zh": "完成 DNA 序列 1。",
+      "description_source": "community-zh",
+      "title": "Best Served Cold",
+      "description": "完成 DNA 序列 1。"
     },
     {
       "api": "ACRevelations_Ach_14",
       "id": 14,
-      "title": "ACRevelations_Ach_14",
-      "description": ""
+      "title_en": "The Reluctant Assassin",
+      "title_zh": "",
+      "description_en": "Complete Desmond Sequence 2.",
+      "description_zh": "完成戴斯蒙德序列 2。",
+      "description_source": "community-zh",
+      "title": "The Reluctant Assassin",
+      "description": "完成戴斯蒙德序列 2。"
     },
     {
       "api": "ACRevelations_Ach_15",
       "id": 15,
-      "title": "ACRevelations_Ach_15",
-      "description": ""
+      "title_en": "Istanbul and Constantinople",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 2.",
+      "description_zh": "完成 DNA 序列 2。",
+      "description_source": "community-zh",
+      "title": "Istanbul and Constantinople",
+      "description": "完成 DNA 序列 2。"
     },
     {
       "api": "ACRevelations_Ach_16",
       "id": 16,
-      "title": "ACRevelations_Ach_16",
-      "description": ""
+      "title_en": "Escape To New York",
+      "title_zh": "",
+      "description_en": "Complete Desmond Sequence 3.",
+      "description_zh": "完成戴斯蒙德序列 3。",
+      "description_source": "community-zh",
+      "title": "Escape To New York",
+      "description": "完成戴斯蒙德序列 3。"
     },
     {
       "api": "ACRevelations_Ach_17",
       "id": 17,
-      "title": "ACRevelations_Ach_17",
-      "description": ""
+      "title_en": "Seal the Deal",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 3.",
+      "description_zh": "完成 DNA 序列 3。",
+      "description_source": "community-zh",
+      "title": "Seal the Deal",
+      "description": "完成 DNA 序列 3。"
     },
     {
       "api": "ACRevelations_Ach_18",
       "id": 18,
-      "title": "ACRevelations_Ach_18",
-      "description": ""
+      "title_en": "The Prince",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 4.",
+      "description_zh": "完成 DNA 序列 4。",
+      "description_source": "community-zh",
+      "title": "The Prince",
+      "description": "完成 DNA 序列 4。"
     },
     {
       "api": "ACRevelations_Ach_19",
       "id": 19,
-      "title": "ACRevelations_Ach_19",
-      "description": ""
+      "title_en": "The Plot Thickens",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 5.",
+      "description_zh": "完成 DNA 序列 5。",
+      "description_source": "community-zh",
+      "title": "The Plot Thickens",
+      "description": "完成 DNA 序列 5。"
     },
     {
       "api": "ACRevelations_Ach_20",
       "id": 20,
-      "title": "ACRevelations_Ach_20",
-      "description": ""
+      "title_en": "Successes and Failures",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 6.",
+      "description_zh": "完成 DNA 序列 6。",
+      "description_source": "community-zh",
+      "title": "Successes and Failures",
+      "description": "完成 DNA 序列 6。"
     },
     {
       "api": "ACRevelations_Ach_21",
       "id": 21,
-      "title": "ACRevelations_Ach_21",
-      "description": ""
+      "title_en": "The Rotten Apple",
+      "title_zh": "",
+      "description_en": "Complete Desmond Sequence 4.",
+      "description_zh": "完成戴斯蒙德序列 4。",
+      "description_source": "community-zh",
+      "title": "The Rotten Apple",
+      "description": "完成戴斯蒙德序列 4。"
     },
     {
       "api": "ACRevelations_Ach_22",
       "id": 22,
-      "title": "ACRevelations_Ach_22",
-      "description": ""
+      "title_en": "Old Boss, New Boss",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 7.",
+      "description_zh": "完成 DNA 序列 7。",
+      "description_source": "community-zh",
+      "title": "Old Boss, New Boss",
+      "description": "完成 DNA 序列 7。"
     },
     {
       "api": "ACRevelations_Ach_23",
       "id": 23,
-      "title": "ACRevelations_Ach_23",
-      "description": ""
+      "title_en": "Priorities",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 8.",
+      "description_zh": "完成 DNA 序列 8。",
+      "description_source": "community-zh",
+      "title": "Priorities",
+      "description": "完成 DNA 序列 8。"
     },
     {
       "api": "ACRevelations_Ach_24",
       "id": 24,
-      "title": "ACRevelations_Ach_24",
-      "description": ""
+      "title_en": "Are You Desmond Miles?",
+      "title_zh": "",
+      "description_en": "Complete Desmond Sequence 5.",
+      "description_zh": "完成戴斯蒙德序列 5。",
+      "description_source": "community-zh",
+      "title": "Are You Desmond Miles?",
+      "description": "完成戴斯蒙德序列 5。"
     },
     {
       "api": "ACRevelations_Ach_25",
       "id": 25,
-      "title": "ACRevelations_Ach_25",
-      "description": ""
+      "title_en": "Revelations",
+      "title_zh": "",
+      "description_en": "Complete DNA Sequence 9.",
+      "description_zh": "完成 DNA 序列 9。",
+      "description_source": "community-zh",
+      "title": "Revelations",
+      "description": "完成 DNA 序列 9。"
     },
     {
       "api": "ACRevelations_Ach_26",
       "id": 26,
-      "title": "ACRevelations_Ach_26",
-      "description": ""
+      "title_en": "Fond Memories",
+      "title_zh": "",
+      "description_en": "Achieve 100% Synchronization in all Sequences.",
+      "description_zh": "所有序列达到 100% 同步。",
+      "description_source": "community-zh",
+      "title": "Fond Memories",
+      "description": "所有序列达到 100% 同步。"
     },
     {
       "api": "ACRevelations_Ach_27",
       "id": 27,
-      "title": "ACRevelations_Ach_27",
-      "description": ""
+      "title_en": "Holy Wisdom",
+      "title_zh": "",
+      "description_en": "Complete the Hagia Sofia challenge level.",
+      "description_zh": "完成圣索菲亚大教堂挑战关卡。",
+      "description_source": "community-zh",
+      "title": "Holy Wisdom",
+      "description": "完成圣索菲亚大教堂挑战关卡。"
     },
     {
       "api": "ACRevelations_Ach_28",
       "id": 28,
-      "title": "ACRevelations_Ach_28",
-      "description": ""
+      "title_en": "Capped",
+      "title_zh": "",
+      "description_en": "Collect all animus data fragments.",
+      "description_zh": "收集全部 Animus 数据碎片。",
+      "description_source": "community-zh",
+      "title": "Capped",
+      "description": "收集全部 Animus 数据碎片。"
     },
     {
       "api": "ACRevelations_Ach_30",
       "id": 30,
-      "title": "ACRevelations_Ach_30",
-      "description": ""
+      "title_en": "Pyromaniac",
+      "title_zh": "",
+      "description_en": "Complete all Bomb Missions.",
+      "description_zh": "完成所有炸弹任务。",
+      "description_source": "community-zh",
+      "title": "Pyromaniac",
+      "description": "完成所有炸弹任务。"
     },
     {
       "api": "ACRevelations_Ach_31",
       "id": 31,
-      "title": "ACRevelations_Ach_31",
-      "description": ""
+      "title_en": "Armchair General",
+      "title_zh": "",
+      "description_en": "Control all cities (except Rhodes) simultaneously in the Mediterranian Defense game.",
+      "description_zh": "在地中海防御中同时控制除罗德岛外的所有城市。",
+      "description_source": "community-zh",
+      "title": "Armchair General",
+      "description": "在地中海防御中同时控制除罗德岛外的所有城市。"
     },
     {
       "api": "ACRevelations_Ach_32",
       "id": 32,
-      "title": "ACRevelations_Ach_32",
-      "description": ""
+      "title_en": "Iron Curtain",
+      "title_zh": "",
+      "description_en": "Perform a perfect den defense without using the cannon.",
+      "description_zh": "不使用火炮，完美完成一次据点防御。",
+      "description_source": "community-zh",
+      "title": "Iron Curtain",
+      "description": "不使用火炮，完美完成一次据点防御。"
     },
     {
       "api": "ACRevelations_Ach_33",
       "id": 33,
-      "title": "ACRevelations_Ach_33",
-      "description": ""
+      "title_en": "Spider Assassin",
+      "title_zh": "",
+      "description_en": "Climb Hagia Sofia, from the ground to the pinnacle, in under 25 seconds.",
+      "description_zh": "在 25 秒内从地面攀爬至圣索菲亚大教堂顶端。",
+      "description_source": "community-zh",
+      "title": "Spider Assassin",
+      "description": "在 25 秒内从地面攀爬至圣索菲亚大教堂顶端。"
     },
     {
       "api": "ACRevelations_Ach_34",
       "id": 34,
-      "title": "ACRevelations_Ach_34",
-      "description": ""
+      "title_en": "A Friend Indeed",
+      "title_zh": "",
+      "description_en": "Complete all Faction Creed Challenges from a single faction.",
+      "description_zh": "完成任意一个派系的全部信条挑战。",
+      "description_source": "community-zh",
+      "title": "A Friend Indeed",
+      "description": "完成任意一个派系的全部信条挑战。"
     },
     {
       "api": "ACRevelations_Ach_35",
       "id": 35,
-      "title": "ACRevelations_Ach_35",
-      "description": ""
+      "title_en": "Tax Evasion",
+      "title_zh": "",
+      "description_en": "Get your money back from a Templar tax collector.",
+      "description_zh": "从圣殿骑士税吏手中夺回你的钱。",
+      "description_source": "community-zh",
+      "title": "Tax Evasion",
+      "description": "从圣殿骑士税吏手中夺回你的钱。"
     },
     {
       "api": "ACRevelations_Ach_36",
       "id": 36,
-      "title": "ACRevelations_Ach_36",
-      "description": ""
+      "title_en": "The Mentor",
+      "title_zh": "",
+      "description_en": "Have seven trainees reach the rank of Master Assassin.",
+      "description_zh": "让七名刺客学徒晋升为刺客大师。",
+      "description_source": "community-zh",
+      "title": "The Mentor",
+      "description": "让七名刺客学徒晋升为刺客大师。"
     },
     {
       "api": "ACRevelations_Ach_37",
       "id": 37,
-      "title": "ACRevelations_Ach_37",
-      "description": ""
+      "title_en": "Lightning Strikes",
+      "title_zh": "",
+      "description_en": "Kill 5 guards in 5 seconds using only your hidden blades.",
+      "description_zh": "仅使用袖剑，在 5 秒内杀死 5 名守卫。",
+      "description_source": "community-zh",
+      "title": "Lightning Strikes",
+      "description": "仅使用袖剑，在 5 秒内杀死 5 名守卫。"
     },
     {
       "api": "ACRevelations_Ach_38",
       "id": 38,
-      "title": "ACRevelations_Ach_38",
-      "description": ""
+      "title_en": "Overkiller",
+      "title_zh": "",
+      "description_en": "Assassinate 50 guards with the hidden blade.",
+      "description_zh": "使用袖剑暗杀 50 名守卫。",
+      "description_source": "community-zh",
+      "title": "Overkiller",
+      "description": "使用袖剑暗杀 50 名守卫。"
     },
     {
       "api": "ACRevelations_Ach_39",
       "id": 39,
-      "title": "ACRevelations_Ach_39",
-      "description": ""
+      "title_en": "Show-Off",
+      "title_zh": "",
+      "description_en": "Parachute onto a zipline.",
+      "description_zh": "使用降落伞降落到滑索上。",
+      "description_source": "community-zh",
+      "title": "Show-Off",
+      "description": "使用降落伞降落到滑索上。"
     },
     {
       "api": "ACRevelations_Ach_41",
       "id": 41,
-      "title": "ACRevelations_Ach_41",
-      "description": ""
+      "title_en": "Sage",
+      "title_zh": "",
+      "description_en": "Collect all available books.",
+      "description_zh": "收集全部可获得的书籍。",
+      "description_source": "community-zh",
+      "title": "Sage",
+      "description": "收集全部可获得的书籍。"
     },
     {
       "api": "ACRevelations_Ach_42",
       "id": 42,
-      "title": "ACRevelations_Ach_42",
-      "description": ""
+      "title_en": "Fast Fingers",
+      "title_zh": "",
+      "description_en": "Loot 50 dead guards with thief looting.",
+      "description_zh": "利用盗贼搜刮能力搜刮 50 名死亡守卫。",
+      "description_source": "community-zh",
+      "title": "Fast Fingers",
+      "description": "利用盗贼搜刮能力搜刮 50 名死亡守卫。"
     },
     {
       "api": "ACRevelations_Ach_43",
       "id": 43,
-      "title": "ACRevelations_Ach_43",
-      "description": ""
+      "title_en": "Mosh Pit",
+      "title_zh": "",
+      "description_en": "Have 10 guards poisoned at the same time.",
+      "description_zh": "使 10 名守卫同时处于中毒状态。",
+      "description_source": "community-zh",
+      "title": "Mosh Pit",
+      "description": "使 10 名守卫同时处于中毒状态。"
     },
     {
       "api": "ACRevelations_Ach_44",
       "id": 44,
-      "title": "ACRevelations_Ach_44",
-      "description": ""
+      "title_en": "Mouse Trap",
+      "title_zh": "",
+      "description_en": "Kill 5 guards with a scaffold after they have been stunned by caltrops.",
+      "description_zh": "先用铁蒺藜使守卫眩晕，再用脚手架杀死 5 名守卫。",
+      "description_source": "community-zh",
+      "title": "Mouse Trap",
+      "description": "先用铁蒺藜使守卫眩晕，再用脚手架杀死 5 名守卫。"
     },
     {
       "api": "ACRevelations_Ach_45",
       "id": 45,
-      "title": "ACRevelations_Ach_45",
-      "description": ""
+      "title_en": "Craft Maniac",
+      "title_zh": "",
+      "description_en": "Craft 30 bombs.",
+      "description_zh": "制作 30 枚炸弹。",
+      "description_source": "community-zh",
+      "title": "Craft Maniac",
+      "description": "制作 30 枚炸弹。"
     },
     {
       "api": "ACRevelations_Ach_46",
       "id": 46,
-      "title": "ACRevelations_Ach_46",
-      "description": ""
+      "title_en": "My Protégé",
+      "title_zh": "",
+      "description_en": "Have one trainee reach the rank of Master Assassin.",
+      "description_zh": "让一名刺客学徒晋升为刺客大师。",
+      "description_source": "community-zh",
+      "title": "My Protégé",
+      "description": "让一名刺客学徒晋升为刺客大师。"
     },
     {
       "api": "ACRevelations_Ach_47",
       "id": 47,
-      "title": "ACRevelations_Ach_47",
-      "description": ""
+      "title_en": "Almost flying",
+      "title_zh": "",
+      "description_en": "Parachute directly from the top of the Galata Tower to the golden horn.",
+      "description_zh": "从加拉塔塔顶直接使用降落伞飞至金角湾。",
+      "description_source": "community-zh",
+      "title": "Almost flying",
+      "description": "从加拉塔塔顶直接使用降落伞飞至金角湾。"
     },
     {
       "api": "ACRevelations_Ach_48",
       "id": 48,
-      "title": "ACRevelations_Ach_48",
-      "description": ""
+      "title_en": "Silent but deadly",
+      "title_zh": "",
+      "description_en": "Kill three guards simultaneously with only throwing knives.",
+      "description_zh": "仅使用飞刀同时杀死 3 名守卫。",
+      "description_source": "community-zh",
+      "title": "Silent but deadly",
+      "description": "仅使用飞刀同时杀死 3 名守卫。"
     },
     {
       "api": "ACRevelations_Ach_49",
       "id": 49,
-      "title": "ACRevelations_Ach_49",
-      "description": ""
+      "title_en": "I can see you",
+      "title_zh": "",
+      "description_en": "Kill 5 guards while under the cover of a smoke screen bomb.",
+      "description_zh": "在烟雾弹的掩护下杀死 5 名守卫。",
+      "description_source": "community-zh",
+      "title": "I can see you",
+      "description": "在烟雾弹的掩护下杀死 5 名守卫。"
     },
     {
       "api": "ACRevelations_Ach_50",
       "id": 50,
-      "title": "ACRevelations_Ach_50",
-      "description": ""
+      "title_en": "Monster's dance",
+      "title_zh": "",
+      "description_en": "Have a guard incapacitate 3 civilians while he's poisoned.",
+      "description_zh": "让一名中毒守卫击倒 3 名平民。",
+      "description_source": "community-zh",
+      "title": "Monster's dance",
+      "description": "让一名中毒守卫击倒 3 名平民。"
     },
     {
       "api": "ACRevelations_Ach_51",
       "id": 51,
-      "title": "ACRevelations_Ach_51",
-      "description": ""
+      "title_en": "Bully",
+      "title_zh": "",
+      "description_en": "Find and beat up Duccio.",
+      "description_zh": "找到并痛打一顿杜乔。",
+      "description_source": "community-zh",
+      "title": "Bully",
+      "description": "找到并痛打一顿杜乔。"
     },
     {
       "api": "ACRevelations_Ach_52",
       "id": 52,
-      "title": "ACRevelations_Ach_52",
-      "description": ""
+      "title_en": "Part of the Creed",
+      "title_zh": "",
+      "description_en": "Take the induction leap of faith",
+      "description_zh": "完成入会仪式的信仰之跃。",
+      "description_source": "community-zh",
+      "title": "Part of the Creed",
+      "description": "完成入会仪式的信仰之跃。"
     },
     {
       "api": "ACRevelations_Ach_53",
       "id": 53,
-      "title": "ACRevelations_Ach_53",
-      "description": ""
+      "title_en": "Jump they say",
+      "title_zh": "",
+      "description_en": "Reach the Animus memo",
+      "description_zh": "到达 Animus 备忘录。",
+      "description_source": "community-zh",
+      "title": "Jump they say",
+      "description": "到达 Animus 备忘录。"
     },
     {
       "api": "ACRevelations_Ach_54",
       "id": 54,
-      "title": "ACRevelations_Ach_54",
-      "description": ""
+      "title_en": "Enter the Animus",
+      "title_zh": "",
+      "description_en": "Enter the Animus simulation",
+      "description_zh": "进入 Animus 模拟环境。",
+      "description_source": "community-zh",
+      "title": "Enter the Animus",
+      "description": "进入 Animus 模拟环境。"
     },
     {
       "api": "ACRevelations_Ach_55",
       "id": 55,
-      "title": "ACRevelations_Ach_55",
-      "description": ""
+      "title_en": "Meet your maker",
+      "title_zh": "",
+      "description_en": "Finish memory five",
+      "description_zh": "完成记忆 5。",
+      "description_source": "community-zh",
+      "title": "Meet your maker",
+      "description": "完成记忆 5。"
     },
     {
       "api": "ACRevelations_Ach_56",
       "id": 56,
-      "title": "ACRevelations_Ach_56",
-      "description": ""
+      "title_en": "The Loop",
+      "title_zh": "",
+      "description_en": "Experience the loop",
+      "description_zh": "经历循环。",
+      "description_source": "community-zh",
+      "title": "The Loop",
+      "description": "经历循环。"
     },
     {
       "api": "ACRevelations_Ach_57",
       "id": 57,
-      "title": "ACRevelations_Ach_57",
-      "description": ""
+      "title_en": "Find all Pieces",
+      "title_zh": "",
+      "description_en": "Find all of the decipher fragments",
+      "description_zh": "找到全部解密碎片。",
+      "description_source": "community-zh",
+      "title": "Find all Pieces",
+      "description": "找到全部解密碎片。"
     },
     {
       "api": "ACRevelations_Ach_58",
       "id": 58,
-      "title": "ACRevelations_Ach_58",
-      "description": ""
+      "title_en": "Breaking the Loop",
+      "title_zh": "",
+      "description_en": "Break the loop, escape the cycle",
+      "description_zh": "打破循环，逃离轮回。",
+      "description_source": "community-zh",
+      "title": "Breaking the Loop",
+      "description": "打破循环，逃离轮回。"
     },
     {
       "api": "ACRevelations_Ach_59",
       "id": 59,
-      "title": "ACRevelations_Ach_59",
-      "description": ""
+      "title_en": "Save yourself",
+      "title_zh": "",
+      "description_en": "Land on a block after falling more than 25 meters",
+      "description_zh": "从超过 25 米的高度坠落后落到方块上。",
+      "description_source": "community-zh",
+      "title": "Save yourself",
+      "description": "从超过 25 米的高度坠落后落到方块上。"
     },
     {
       "api": "ACRevelations_Ach_60",
       "id": 60,
-      "title": "ACRevelations_Ach_60",
-      "description": ""
+      "title_en": "Impress Warren Vidic",
+      "title_zh": "",
+      "description_en": "Complete the Animus testing sequence without failing",
+      "description_zh": "不失败地完成 Animus 测试序列。",
+      "description_source": "community-zh",
+      "title": "Impress Warren Vidic",
+      "description": "不失败地完成 Animus 测试序列。"
     },
     {
       "api": "ACRevelations_Ach_61",
       "id": 61,
-      "title": "ACRevelations_Ach_61",
-      "description": ""
+      "title_en": "Cross Styx without dying",
+      "title_zh": "",
+      "description_en": "Make it across the river Styx without failing",
+      "description_zh": "不失败地通过冥河斯堤克斯。",
+      "description_source": "community-zh",
+      "title": "Cross Styx without dying",
+      "description": "不失败地通过冥河斯堤克斯。"
     }
   ],
   "242050": [
     {
       "api": "ACBF_Ach_1",
       "id": 1,
-      "title": "ACBF_Ach_1",
-      "description": ""
+      "title_en": "Heroes Aren't Born",
+      "title_zh": "英雄尚未誕生",
+      "description_en": "Complete memory sequence 1.",
+      "description_zh": "完成记忆序列 1。",
+      "description_source": "official-tw",
+      "title": "英雄尚未誕生",
+      "description": "完成记忆序列 1。"
     },
     {
       "api": "ACBF_Ach_2",
       "id": 2,
-      "title": "ACBF_Ach_2",
-      "description": ""
+      "title_en": "Good While It Lasted",
+      "title_zh": "往事多美好",
+      "description_en": "Complete memory sequence 2.",
+      "description_zh": "完成记忆序列 2。",
+      "description_source": "official-tw",
+      "title": "往事多美好",
+      "description": "完成记忆序列 2。"
     },
     {
       "api": "ACBF_Ach_3",
       "id": 3,
-      "title": "ACBF_Ach_3",
-      "description": ""
+      "title_en": "A Pirate's Life For Me",
+      "title_zh": "我的海盜生涯",
+      "description_en": "Complete memory sequence 3.",
+      "description_zh": "完成记忆序列 3。",
+      "description_source": "official-tw",
+      "title": "我的海盜生涯",
+      "description": "完成记忆序列 3。"
     },
     {
       "api": "ACBF_Ach_4",
       "id": 4,
-      "title": "ACBF_Ach_4",
-      "description": ""
+      "title_en": "No Apologies",
+      "title_zh": "問心無愧",
+      "description_en": "Complete memory sequence 4.",
+      "description_zh": "完成记忆序列 4。",
+      "description_source": "official-tw",
+      "title": "問心無愧",
+      "description": "完成记忆序列 4。"
     },
     {
       "api": "ACBF_Ach_5",
       "id": 5,
-      "title": "ACBF_Ach_5",
-      "description": ""
+      "title_en": "Death Of A Salesman",
+      "title_zh": "推銷員之死",
+      "description_en": "Complete memory sequence 5.",
+      "description_zh": "完成记忆序列 5。",
+      "description_source": "official-tw",
+      "title": "推銷員之死",
+      "description": "完成记忆序列 5。"
     },
     {
       "api": "ACBF_Ach_6",
       "id": 6,
-      "title": "ACBF_Ach_6",
-      "description": ""
+      "title_en": "Mixing Up The Medicines",
+      "title_zh": "混合藥物",
+      "description_en": "Complete memory sequence 6.",
+      "description_zh": "完成记忆序列 6。",
+      "description_source": "official-tw",
+      "title": "混合藥物",
+      "description": "完成记忆序列 6。"
     },
     {
       "api": "ACBF_Ach_7",
       "id": 7,
-      "title": "ACBF_Ach_7",
-      "description": ""
+      "title_en": "The Hammer Falls",
+      "title_zh": "致命一擊",
+      "description_en": "Complete memory sequence 7.",
+      "description_zh": "完成记忆序列 7。",
+      "description_source": "official-tw",
+      "title": "致命一擊",
+      "description": "完成记忆序列 7。"
     },
     {
       "api": "ACBF_Ach_8",
       "id": 8,
-      "title": "ACBF_Ach_8",
-      "description": ""
+      "title_en": "Adrift",
+      "title_zh": "漂流",
+      "description_en": "Complete memory sequence 8.",
+      "description_zh": "完成记忆序列 8。",
+      "description_source": "official-tw",
+      "title": "漂流",
+      "description": "完成记忆序列 8。"
     },
     {
       "api": "ACBF_Ach_9",
       "id": 9,
-      "title": "ACBF_Ach_9",
-      "description": ""
+      "title_en": "A New Hope",
+      "title_zh": "新的希望",
+      "description_en": "Complete memory sequence 9.",
+      "description_zh": "完成记忆序列 9。",
+      "description_source": "official-tw",
+      "title": "新的希望",
+      "description": "完成记忆序列 9。"
     },
     {
       "api": "ACBF_Ach_10",
       "id": 10,
-      "title": "ACBF_Ach_10",
-      "description": ""
+      "title_en": "My Elusive Fortune",
+      "title_zh": "找不著的財富",
+      "description_en": "Complete memory sequence 10.",
+      "description_zh": "完成记忆序列 10。",
+      "description_source": "official-tw",
+      "title": "找不著的財富",
+      "description": "完成记忆序列 10。"
     },
     {
       "api": "ACBF_Ach_11",
       "id": 11,
-      "title": "ACBF_Ach_11",
-      "description": ""
+      "title_en": "Been Down So Long...",
+      "title_zh": "沮喪已久...",
+      "description_en": "Complete memory sequence 11.",
+      "description_zh": "完成记忆序列 11。",
+      "description_source": "official-tw",
+      "title": "沮喪已久...",
+      "description": "完成记忆序列 11。"
     },
     {
       "api": "ACBF_Ach_12",
       "id": 12,
-      "title": "ACBF_Ach_12",
-      "description": ""
+      "title_en": "Just Like Starting Over",
+      "title_zh": "彷彿一切從頭",
+      "description_en": "Complete memory sequence 12.",
+      "description_zh": "完成记忆序列 12。",
+      "description_source": "official-tw",
+      "title": "彷彿一切從頭",
+      "description": "完成记忆序列 12。"
     },
     {
       "api": "ACBF_Ach_13",
       "id": 13,
-      "title": "ACBF_Ach_13",
-      "description": ""
+      "title_en": "Saw That One Coming...",
+      "title_zh": "遇見一個未來...",
+      "description_en": "Complete memory sequence 13.",
+      "description_zh": "完成记忆序列 13。",
+      "description_source": "official-tw",
+      "title": "遇見一個未來...",
+      "description": "完成记忆序列 13。"
     },
     {
       "api": "ACBF_Ach_14",
       "id": 14,
-      "title": "ACBF_Ach_14",
-      "description": ""
+      "title_en": "Routine Hacking",
+      "title_zh": "尋常駭進",
+      "description_en": "Complete present day mission 2.",
+      "description_zh": "完成现代任务 2。",
+      "description_source": "official-tw",
+      "title": "尋常駭進",
+      "description": "完成现代任务 2。"
     },
     {
       "api": "ACBF_Ach_15",
       "id": 15,
-      "title": "ACBF_Ach_15",
-      "description": ""
+      "title_en": "Getting Weird Around Here",
+      "title_zh": "這裡愈來愈詭異",
+      "description_en": "Complete present day mission 3.",
+      "description_zh": "完成现代任务 3。",
+      "description_source": "official-tw",
+      "title": "這裡愈來愈詭異",
+      "description": "完成现代任务 3。"
     },
     {
       "api": "ACBF_Ach_16",
       "id": 16,
-      "title": "ACBF_Ach_16",
-      "description": ""
+      "title_en": "Bunker Buddies",
+      "title_zh": "地下室的好哥們",
+      "description_en": "Complete present day mission 4.",
+      "description_zh": "完成现代任务 4。",
+      "description_source": "official-tw",
+      "title": "地下室的好哥們",
+      "description": "完成现代任务 4。"
     },
     {
       "api": "ACBF_Ach_17",
       "id": 17,
-      "title": "ACBF_Ach_17",
-      "description": ""
+      "title_en": "It's All Good",
+      "title_zh": "一切都很好",
+      "description_en": "Complete present day mission 5.",
+      "description_zh": "完成现代任务 5。",
+      "description_source": "official-tw",
+      "title": "一切都很好",
+      "description": "完成现代任务 5。"
     },
     {
       "api": "ACBF_Ach_18",
       "id": 18,
-      "title": "ACBF_Ach_18",
-      "description": ""
+      "title_en": "By The Book",
+      "title_zh": "循規蹈矩",
+      "description_en": "Complete 100% of all main mission constraints.",
+      "description_zh": "完成 100% 所有主线任务的条件。",
+      "description_source": "official-tw",
+      "title": "循規蹈矩",
+      "description": "完成 100% 所有主线任务的条件。"
     },
     {
       "api": "ACBF_Ach_19",
       "id": 19,
-      "title": "ACBF_Ach_19",
-      "description": ""
+      "title_en": "Hungover",
+      "title_zh": "宿醉",
+      "description_en": "Wake up in a haystack.",
+      "description_zh": "在稻草堆中醒来。",
+      "description_source": "official-tw",
+      "title": "宿醉",
+      "description": "在稻草堆中醒来。"
     },
     {
       "api": "ACBF_Ach_20",
       "id": 20,
-      "title": "ACBF_Ach_20",
-      "description": ""
+      "title_en": "Silence, Fool!",
+      "title_zh": "安靜點，笨蛋！",
+      "description_en": "Kill a guard ringing a bell.",
+      "description_zh": "杀死一名正在摇警钟的守卫。",
+      "description_source": "official-tw",
+      "title": "安靜點，笨蛋！",
+      "description": "杀死一名正在摇警钟的守卫。"
     },
     {
       "api": "ACBF_Ach_21",
       "id": 21,
-      "title": "ACBF_Ach_21",
-      "description": ""
+      "title_en": "Owned",
+      "title_zh": "擁有",
+      "description_en": "Complete every activity in a single location.",
+      "description_zh": "在单一地点完成每个活动。",
+      "description_source": "official-tw",
+      "title": "擁有",
+      "description": "在单一地点完成每个活动。"
     },
     {
       "api": "ACBF_Ach_22",
       "id": 22,
-      "title": "ACBF_Ach_22",
-      "description": ""
+      "title_en": "Vault Raider",
+      "title_zh": "寶藏掠奪",
+      "description_en": "Unlock the secret door in Tulum.",
+      "description_zh": "开启图卢姆的暗门。",
+      "description_source": "official-tw",
+      "title": "寶藏掠奪",
+      "description": "开启图卢姆的暗门。"
     },
     {
       "api": "ACBF_Ach_23",
       "id": 23,
-      "title": "ACBF_Ach_23",
-      "description": ""
+      "title_en": "Killer Killer",
+      "title_zh": "殺手中的殺手",
+      "description_en": "Harpoon a killer whale.",
+      "description_zh": "用鱼叉杀死鲸鱼。",
+      "description_source": "official-tw",
+      "title": "殺手中的殺手",
+      "description": "用鱼叉杀死鲸鱼。"
     },
     {
       "api": "ACBF_Ach_24",
       "id": 24,
-      "title": "ACBF_Ach_24",
-      "description": ""
+      "title_en": "Help A Brother Out",
+      "title_zh": "幫兄弟逃出來",
+      "description_en": "Complete a Templar Hunt sequence.",
+      "description_zh": "完成一个猎杀圣殿骑士序列。",
+      "description_source": "official-tw",
+      "title": "幫兄弟逃出來",
+      "description": "完成一个猎杀圣殿骑士序列。"
     },
     {
       "api": "ACBF_Ach_25",
       "id": 25,
-      "title": "ACBF_Ach_25",
-      "description": ""
+      "title_en": "Sea Legs",
+      "title_zh": "不再暈船",
+      "description_en": "Complete all naval contracts.",
+      "description_zh": "完成所有的海军契约。",
+      "description_source": "official-tw",
+      "title": "不再暈船",
+      "description": "完成所有的海军契约。"
     },
     {
       "api": "ACBF_Ach_26",
       "id": 26,
-      "title": "ACBF_Ach_26",
-      "description": ""
+      "title_en": "King Of The Castle",
+      "title_zh": "城堡之王",
+      "description_en": "Capture all forts.",
+      "description_zh": "夺占所有的堡垒。",
+      "description_source": "official-tw",
+      "title": "城堡之王",
+      "description": "夺占所有的堡垒。"
     },
     {
       "api": "ACBF_Ach_27",
       "id": 27,
-      "title": "ACBF_Ach_27",
-      "description": ""
+      "title_en": "Employee Of The Month",
+      "title_zh": "本月最佳員工",
+      "description_en": "Complete 25 Abstergo challenges.",
+      "description_zh": "完成 25 项 Abstergo 挑战。",
+      "description_source": "official-tw",
+      "title": "本月最佳員工",
+      "description": "完成 25 项 Abstergo 挑战。"
     },
     {
       "api": "ACBF_Ach_28",
       "id": 28,
-      "title": "ACBF_Ach_28",
-      "description": ""
+      "title_en": "Business And Pleasure",
+      "title_zh": "樂在工作",
+      "description_en": "Earn 50,000 reales.",
+      "description_zh": "赚到 50,000 银圆。",
+      "description_source": "official-tw",
+      "title": "樂在工作",
+      "description": "赚到 50,000 银圆。"
     },
     {
       "api": "ACBF_Ach_29",
       "id": 29,
-      "title": "ACBF_Ach_29",
-      "description": ""
+      "title_en": "Mer-man",
+      "title_zh": "游泳健將",
+      "description_en": "Swim a total of 1 nmi.",
+      "description_zh": "游泳总距离达 1 海里。",
+      "description_source": "official-tw",
+      "title": "游泳健將",
+      "description": "游泳总距离达 1 海里。"
     },
     {
       "api": "ACBF_Ach_30",
       "id": 30,
-      "title": "ACBF_Ach_30",
-      "description": ""
+      "title_en": "Redingote Up!",
+      "title_zh": "整裝待發！",
+      "description_en": "Craft the Hunter outfit.",
+      "description_zh": "制作猎人套装。",
+      "description_source": "official-tw",
+      "title": "整裝待發！",
+      "description": "制作猎人套装。"
     },
     {
       "api": "ACBF_Ach_31",
       "id": 31,
-      "title": "ACBF_Ach_31",
-      "description": ""
+      "title_en": "Thug Life",
+      "title_zh": "歹徒人生",
+      "description_en": "Plunder 30 ships.",
+      "description_zh": "掠夺 30 艘船。",
+      "description_source": "official-tw",
+      "title": "歹徒人生",
+      "description": "掠夺 30 艘船。"
     },
     {
       "api": "ACBF_Ach_32",
       "id": 32,
-      "title": "ACBF_Ach_32",
-      "description": ""
+      "title_en": "Devil Of The Caribbean",
+      "title_zh": "加勒比海惡魔",
+      "description_en": "Defeat all 4 legendary ships.",
+      "description_zh": "击败全部 4 艘传说之船。",
+      "description_source": "official-tw",
+      "title": "加勒比海惡魔",
+      "description": "击败全部 4 艘传说之船。"
     },
     {
       "api": "ACBF_Ach_33",
       "id": 33,
-      "title": "ACBF_Ach_33",
-      "description": ""
+      "title_en": "Destroyer",
+      "title_zh": "破壞者",
+      "description_en": "Fully upgrade the Jackdaw.",
+      "description_zh": "完全升级寒鸦号。",
+      "description_source": "official-tw",
+      "title": "破壞者",
+      "description": "完全升级寒鸦号。"
     },
     {
       "api": "ACBF_Ach_34",
       "id": 34,
-      "title": "ACBF_Ach_34",
-      "description": ""
+      "title_en": "Seven Deadly Seas",
+      "title_zh": "探索七海",
+      "description_en": "Explore all underwater shipwrecks.",
+      "description_zh": "探索所有的海底沉船。",
+      "description_source": "official-tw",
+      "title": "探索七海",
+      "description": "探索所有的海底沉船。"
     },
     {
       "api": "ACBF_Ach_35",
       "id": 35,
-      "title": "ACBF_Ach_35",
-      "description": ""
+      "title_en": "Barfly",
+      "title_zh": "酒館常客",
+      "description_en": "Unlock all taverns.",
+      "description_zh": "开启所有的酒馆。",
+      "description_source": "official-tw",
+      "title": "酒館常客",
+      "description": "开启所有的酒馆。"
     },
     {
       "api": "ACBF_Ach_36",
       "id": 36,
-      "title": "ACBF_Ach_36",
-      "description": ""
+      "title_en": "Cannon fodder",
+      "title_zh": "砲灰",
+      "description_en": "Recruit 500 crew members.",
+      "description_zh": "招募 500 名船员。",
+      "description_source": "official-tw",
+      "title": "砲灰",
+      "description": "招募 500 名船员。"
     },
     {
       "api": "ACBF_Ach_37",
       "id": 37,
-      "title": "ACBF_Ach_37",
-      "description": ""
+      "title_en": "FTFY",
+      "title_zh": "替你搞定！",
+      "description_en": "Fully upgrade your hideout.",
+      "description_zh": "完全升级你的藏身处。",
+      "description_source": "official-tw",
+      "title": "替你搞定！",
+      "description": "完全升级你的藏身处。"
     },
     {
       "api": "ACBF_Ach_38",
       "id": 38,
-      "title": "ACBF_Ach_38",
-      "description": ""
+      "title_en": "Cartographer",
+      "title_zh": "製圖者",
+      "description_en": "Visit every location of the game.",
+      "description_zh": "到过游戏里的每一个地点。",
+      "description_source": "official-tw",
+      "title": "製圖者",
+      "description": "到过游戏里的每一个地点。"
     },
     {
       "api": "ACBF_Ach_39",
       "id": 39,
-      "title": "ACBF_Ach_39",
-      "description": ""
+      "title_en": "Ghost In The Machine",
+      "title_zh": "機器裡的幽靈",
+      "description_en": "Hack 15 computers in Abstergo Entertainment.",
+      "description_zh": "骇进 15 台 Abstergo Entertainment 的电脑。",
+      "description_source": "official-tw",
+      "title": "機器裡的幽靈",
+      "description": "骇进 15 台 Abstergo Entertainment 的电脑。"
     },
     {
       "api": "ACBF_Ach_40",
       "id": 40,
-      "title": "ACBF_Ach_40",
-      "description": ""
+      "title_en": "Roped In",
+      "title_zh": "繩降",
+      "description_en": "Perform 5 air assassinations from a swinging rope.",
+      "description_zh": "从摆荡的绳索上使出 5 次空中暗杀。",
+      "description_source": "official-tw",
+      "title": "繩降",
+      "description": "从摆荡的绳索上使出 5 次空中暗杀。"
     },
     {
       "api": "ACBF_Ach_41",
       "id": 41,
-      "title": "ACBF_Ach_41",
-      "description": ""
+      "title_en": "Sharing Is Caring",
+      "title_zh": "好東西要跟好友分享",
+      "description_en": "Share each type of discovery with friends once.",
+      "description_zh": "与好友分享每种类型的发现各 1 次。",
+      "description_source": "official-tw",
+      "title": "好東西要跟好友分享",
+      "description": "与好友分享每种类型的发现各 1 次。"
     },
     {
       "api": "ACBF_Ach_42",
       "id": 42,
-      "title": "ACBF_Ach_42",
-      "description": ""
+      "title_en": "All Aboard!",
+      "title_zh": "全員到齊！",
+      "description_en": "Board a ship without losing any crew members.",
+      "description_zh": "在没有失去任何船员的情况下登船。",
+      "description_source": "official-tw",
+      "title": "全員到齊！",
+      "description": "在没有失去任何船员的情况下登船。"
     },
     {
       "api": "ACBF_Ach_43",
       "id": 43,
-      "title": "ACBF_Ach_43",
-      "description": ""
+      "title_en": "Siren Song",
+      "title_zh": "海妖之歌",
+      "description_en": "Rescue pirate hostages by distracting enemies with \"dancers.\"",
+      "description_zh": "利用「舞者」分散敌人注意力以救援海盗人质。",
+      "description_source": "official-tw",
+      "title": "海妖之歌",
+      "description": "利用「舞者」分散敌人注意力以救援海盗人质。"
     },
     {
       "api": "ACBF_Ach_44",
       "id": 44,
-      "title": "ACBF_Ach_44",
-      "description": ""
+      "title_en": "Wild West Indies",
+      "title_zh": "狂野西印度",
+      "description_en": "Kill 4 enemies in a row using multi-pistols.",
+      "description_zh": "使用多管手枪连续刺杀 4 名敌人。",
+      "description_source": "official-tw",
+      "title": "狂野西印度",
+      "description": "使用多管手枪连续刺杀 4 名敌人。"
     },
     {
       "api": "ACBF_Ach_45",
       "id": 45,
-      "title": "ACBF_Ach_45",
-      "description": ""
+      "title_en": "Excavator",
+      "title_zh": "發掘者",
+      "description_en": "Find a buried treasure.",
+      "description_zh": "找到埋藏的宝藏。",
+      "description_source": "official-tw",
+      "title": "發掘者",
+      "description": "找到埋藏的宝藏。"
     },
     {
       "api": "ACBF_Ach_46",
       "id": 46,
-      "title": "ACBF_Ach_46",
-      "description": ""
+      "title_en": "Committed To The Cause",
+      "title_zh": "致力於這個志業",
+      "description_en": "Reach level 55 in Multiplayer.",
+      "description_zh": "在多人模式中达到等级 55。",
+      "description_source": "official-tw",
+      "title": "致力於這個志業",
+      "description": "在多人模式中达到等级 55。"
     },
     {
       "api": "ACBF_Ach_47",
       "id": 47,
-      "title": "ACBF_Ach_47",
-      "description": ""
+      "title_en": "Personal Bag Of Tricks",
+      "title_zh": "個人的小把戲",
+      "description_en": "Finish a game session with an ability set that you customized in Multiplayer.",
+      "description_zh": "用你自订的技能组合完成多人游戏阶段。",
+      "description_source": "official-tw",
+      "title": "個人的小把戲",
+      "description": "用你自订的技能组合完成多人游戏阶段。"
     },
     {
       "api": "ACBF_Ach_48",
       "id": 48,
-      "title": "ACBF_Ach_48",
-      "description": ""
+      "title_en": "Master Of The Caribbean",
+      "title_zh": "加勒比海的主宰",
+      "description_en": "Complete the Discovery Mode of Wolfpack in Multiplayer.",
+      "description_zh": "在多人模式中完成狼群的故事线。",
+      "description_source": "official-tw",
+      "title": "加勒比海的主宰",
+      "description": "在多人模式中完成狼群的故事线。"
     },
     {
       "api": "ACBF_Ach_49",
       "id": 49,
-      "title": "ACBF_Ach_49",
-      "description": ""
+      "title_en": "Lab Technician",
+      "title_zh": "實驗室技術員",
+      "description_en": "Play and complete a game session of Game Lab in the Multiplayer Public playlist.",
+      "description_zh": "在多人公开的游戏选单中，进行并完成游戏实验室阶段。",
+      "description_source": "official-tw",
+      "title": "實驗室技術員",
+      "description": "在多人公开的游戏选单中，进行并完成游戏实验室阶段。"
     },
     {
       "api": "ACBF_Ach_50",
       "id": 50,
-      "title": "ACBF_Ach_50",
-      "description": ""
+      "title_en": "All Rounder",
+      "title_zh": "全能選手",
+      "description_en": "Play on every game mode, and use every ability and ranged weapon once in Multiplayer.",
+      "description_zh": "在多人连线中玩过所有的游戏模式，而且使用过每一个技能以及远程武器至少 1 次。",
+      "description_source": "official-tw",
+      "title": "全能選手",
+      "description": "在多人连线中玩过所有的游戏模式，而且使用过每一个技能以及远程武器至少 1 次。"
     },
     {
       "api": "ACBF_Ach_51",
       "id": 51,
-      "title": "ACBF_Ach_51",
-      "description": ""
+      "title_en": "Sacred Land",
+      "title_zh": "神聖之地",
+      "description_en": "Playing as The Jaguar, be the highest scoring player of a Domination game session.",
+      "description_zh": "扮演美洲豹，成为雄霸天下游戏模式中最高分的玩家。",
+      "description_source": "official-tw",
+      "title": "神聖之地",
+      "description": "扮演美洲豹，成为雄霸天下游戏模式中最高分的玩家。"
     },
     {
       "api": "ACBF_Ach_52",
       "id": 52,
-      "title": "ACBF_Ach_52",
-      "description": ""
+      "title_en": "Queen Anne’s Revenge ",
+      "title_zh": "安妮女王的復仇",
+      "description_en": "Playing as Blackbeard, perform an acrobatic kill and a gun kill in less than 10 seconds.",
+      "description_zh": "扮演黑胡子，在 10 秒内同时用特技刺杀以及手枪杀敌人。",
+      "description_source": "official-tw",
+      "title": "安妮女王的復仇",
+      "description": "扮演黑胡子，在 10 秒内同时用特技刺杀以及手枪杀敌人。"
     },
     {
       "api": "ACBF_Ach_53",
       "id": 53,
-      "title": "ACBF_Ach_53",
-      "description": ""
+      "title_en": "Preemptive Strike ",
+      "title_zh": "先發制人",
+      "description_en": "Playing as The Orchid, block 10 abilities from opponents with Sabotage.",
+      "description_zh": "扮演兰花，想办法阻止敌人使用扰乱弹 10 次。",
+      "description_source": "official-tw",
+      "title": "先發制人",
+      "description": "扮演兰花，想办法阻止敌人使用扰乱弹 10 次。"
     },
     {
       "api": "ACBF_Ach_54",
       "id": 54,
-      "title": "ACBF_Ach_54",
-      "description": ""
+      "title_en": "Elevator to the Gallows ",
+      "title_zh": "絞刑架的升降台",
+      "description_en": "Kill a player using a lift that has been trapped with Booby Trap.",
+      "description_zh": "用吊架杀死一名被诡雷绊住的玩家。",
+      "description_source": "official-tw",
+      "title": "絞刑架的升降台",
+      "description": "用吊架杀死一名被诡雷绊住的玩家。"
     },
     {
       "api": "ACBF_Ach_55",
       "id": 55,
-      "title": "ACBF_Ach_55",
-      "description": ""
+      "title_en": "Liberation Day",
+      "title_zh": "解放日",
+      "description_en": "Free your first slave.",
+      "description_zh": "解放第一名奴隶",
+      "description_source": "official-tw",
+      "title": "解放日",
+      "description": "解放第一名奴隶"
     },
     {
       "api": "ACBF_Ach_56",
       "id": 56,
-      "title": "ACBF_Ach_56",
-      "description": ""
+      "title_en": "Seeds of independence",
+      "title_zh": "獨立的種子",
+      "description_en": "Liberate 500 slaves.",
+      "description_zh": "解放 500 名奴隶",
+      "description_source": "official-tw",
+      "title": "獨立的種子",
+      "description": "解放 500 名奴隶"
     },
     {
       "api": "ACBF_Ach_57",
       "id": 57,
-      "title": "ACBF_Ach_57",
-      "description": ""
+      "title_en": "Firepower",
+      "title_zh": "火力",
+      "description_en": "Kill 5 guards at once with a blunderbuss.",
+      "description_zh": "使用散弹枪一次杀死 5 名守卫",
+      "description_source": "official-tw",
+      "title": "火力",
+      "description": "使用散弹枪一次杀死 5 名守卫"
     },
     {
       "api": "ACBF_Ach_58",
       "id": 58,
-      "title": "ACBF_Ach_58",
-      "description": ""
+      "title_en": "His Own Medicine",
+      "title_zh": "自食惡果",
+      "description_en": "Disarm the Gouverneur and kill him with the branding iron.",
+      "description_zh": "解除总督的武装并用烙铁杀死他",
+      "description_source": "official-tw",
+      "title": "自食惡果",
+      "description": "解除总督的武装并用烙铁杀死他"
     },
     {
       "api": "ACBF_Ach_59",
       "id": 59,
-      "title": "ACBF_Ach_59",
-      "description": ""
+      "title_en": "His Word Was “Perhaps”",
+      "title_zh": "他說「也許」",
+      "description_en": "Freedom Cry - Complete all missions",
+      "description_zh": "完成所有《Freedom Cry》序列",
+      "description_source": "official-tw",
+      "title": "他說「也許」",
+      "description": "完成所有《Freedom Cry》序列"
     },
     {
       "api": "ACBF_Ach_60",
       "id": 60,
-      "title": "ACBF_Ach_60",
-      "description": ""
+      "title_en": "His Full Attention",
+      "title_zh": "全神貫注",
+      "description_en": "Freedom Cry - Achieve 100% synchronization",
+      "description_zh": "完成所有《Freedom Cry》同步",
+      "description_source": "official-tw",
+      "title": "全神貫注",
+      "description": "完成所有《Freedom Cry》同步"
     }
   ],
   "2208920": [
     {
       "api": "ACValhalla_Ach_1",
       "id": 1,
-      "title": "ACValhalla_Ach_1",
-      "description": ""
+      "title_en": "The Saga Begins",
+      "title_zh": "传说揭幕",
+      "description_en": "Complete the Prologue",
+      "description_zh": "完成序幕",
+      "description_source": "official-zh",
+      "title": "传说揭幕",
+      "description": "完成序幕"
     },
     {
       "api": "ACValhalla_Ach_2",
       "id": 2,
-      "title": "ACValhalla_Ach_2",
-      "description": ""
+      "title_en": "To England!",
+      "title_zh": "前往英格兰！",
+      "description_en": "Leave Norway",
+      "description_zh": "离开挪威",
+      "description_source": "official-zh",
+      "title": "前往英格兰！",
+      "description": "离开挪威"
     },
     {
       "api": "ACValhalla_Ach_3",
       "id": 3,
-      "title": "ACValhalla_Ach_3",
-      "description": ""
+      "title_en": "Hard Choices",
+      "title_zh": "困难抉择",
+      "description_en": "Complete the Grantebridgescire Arc",
+      "description_zh": "完成剑桥郡任务线",
+      "description_source": "official-zh",
+      "title": "困难抉择",
+      "description": "完成剑桥郡任务线"
     },
     {
       "api": "ACValhalla_Ach_4",
       "id": 4,
-      "title": "ACValhalla_Ach_4",
-      "description": ""
+      "title_en": "The Order Is Revealed",
+      "title_zh": "揭穿教团",
+      "description_en": "Complete the Lunden Arc",
+      "description_zh": "完成伦敦任务线",
+      "description_source": "official-zh",
+      "title": "揭穿教团",
+      "description": "完成伦敦任务线"
     },
     {
       "api": "ACValhalla_Ach_5",
       "id": 5,
-      "title": "ACValhalla_Ach_5",
-      "description": ""
+      "title_en": "The Good Saxon",
+      "title_zh": "撒克逊义人",
+      "description_en": "Complete the East Anglia Arc",
+      "description_zh": "完成东盎格利亚任务线",
+      "description_source": "official-zh",
+      "title": "撒克逊义人",
+      "description": "完成东盎格利亚任务线"
     },
     {
       "api": "ACValhalla_Ach_6",
       "id": 6,
-      "title": "ACValhalla_Ach_6",
-      "description": ""
+      "title_en": "Take My Hand",
+      "title_zh": "执子之手",
+      "description_en": "Complete the Cent Arc",
+      "description_zh": "完成肯特任务线",
+      "description_source": "official-zh",
+      "title": "执子之手",
+      "description": "完成肯特任务线"
     },
     {
       "api": "ACValhalla_Ach_7",
       "id": 7,
-      "title": "ACValhalla_Ach_7",
-      "description": ""
+      "title_en": "Calling in a Favor",
+      "title_zh": "讨还人情",
+      "description_en": "Complete the Suthsexe Arc",
+      "description_zh": "完成苏塞克斯任务线",
+      "description_source": "official-zh",
+      "title": "讨还人情",
+      "description": "完成苏塞克斯任务线"
     },
     {
       "api": "ACValhalla_Ach_8",
       "id": 8,
-      "title": "ACValhalla_Ach_8",
-      "description": ""
+      "title_en": "The Enemy of My Enemy",
+      "title_zh": "敌人的敌人",
+      "description_en": "Complete the Wincestre Arc",
+      "description_zh": "完成温彻斯特任务线",
+      "description_source": "official-zh",
+      "title": "敌人的敌人",
+      "description": "完成温彻斯特任务线"
     },
     {
       "api": "ACValhalla_Ach_9",
       "id": 9,
-      "title": "ACValhalla_Ach_9",
-      "description": ""
+      "title_en": "In the Footsteps of the Gods",
+      "title_zh": "众神的足迹",
+      "description_en": "Complete the Asgard and Jotunheim quests",
+      "description_zh": "完成阿斯加德和约顿海姆的任务",
+      "description_source": "official-zh",
+      "title": "众神的足迹",
+      "description": "完成阿斯加德和约顿海姆的任务"
     },
     {
       "api": "ACValhalla_Ach_10",
       "id": 10,
-      "title": "ACValhalla_Ach_10",
-      "description": ""
+      "title_en": "As It Was Foretold",
+      "title_zh": "预言成真",
+      "description_en": "Complete \"The Prophecy\" storyline",
+      "description_zh": "完成“预言”任务线",
+      "description_source": "official-zh",
+      "title": "预言成真",
+      "description": "完成“预言”任务线"
     },
     {
       "api": "ACValhalla_Ach_11",
       "id": 11,
-      "title": "ACValhalla_Ach_11",
-      "description": ""
+      "title_en": "England Subdued",
+      "title_zh": "英格兰臣服",
+      "description_en": "Complete Hamtunscire Arc",
+      "description_zh": "完成汉姆顿郡任务线",
+      "description_source": "official-zh",
+      "title": "英格兰臣服",
+      "description": "完成汉姆顿郡任务线"
     },
     {
       "api": "ACValhalla_Ach_12",
       "id": 12,
-      "title": "ACValhalla_Ach_12",
-      "description": ""
+      "title_en": "Disorder of the Ancients",
+      "title_zh": "上古失序者",
+      "description_en": "Eliminate all targets of the Order of Ancients",
+      "description_zh": "消灭上古维序者教团的所有目标",
+      "description_source": "official-zh",
+      "title": "上古失序者",
+      "description": "消灭上古维序者教团的所有目标"
     },
     {
       "api": "ACValhalla_Ach_13",
       "id": 13,
-      "title": "ACValhalla_Ach_13",
-      "description": ""
+      "title_en": "Rampage",
+      "title_zh": "横行霸道",
+      "description_en": "Complete your first raid in England",
+      "description_zh": "完成在英格兰的初次劫掠",
+      "description_source": "official-zh",
+      "title": "横行霸道",
+      "description": "完成在英格兰的初次劫掠"
     },
     {
       "api": "ACValhalla_Ach_14",
       "id": 14,
-      "title": "ACValhalla_Ach_14",
-      "description": ""
+      "title_en": "It's Alive!",
+      "title_zh": "它活了！",
+      "description_en": "Create a Jomsviking",
+      "description_zh": "创造一名维京雇佣兵",
+      "description_source": "official-zh",
+      "title": "它活了！",
+      "description": "创造一名维京雇佣兵"
     },
     {
       "api": "ACValhalla_Ach_15",
       "id": 15,
-      "title": "ACValhalla_Ach_15",
-      "description": ""
+      "title_en": "Tranquility",
+      "title_zh": "宁静",
+      "description_en": "Complete a Standing Stone puzzle",
+      "description_zh": "完成一道立石谜题",
+      "description_source": "official-zh",
+      "title": "宁静",
+      "description": "完成一道立石谜题"
     },
     {
       "api": "ACValhalla_Ach_16",
       "id": 16,
-      "title": "ACValhalla_Ach_16",
-      "description": ""
+      "title_en": "Equilibrium",
+      "title_zh": "平衡",
+      "description_en": "Complete 3 Cairn challenges",
+      "description_zh": "完成 3 次叠石挑战",
+      "description_source": "official-zh",
+      "title": "平衡",
+      "description": "完成 3 次叠石挑战"
     },
     {
       "api": "ACValhalla_Ach_17",
       "id": 17,
-      "title": "ACValhalla_Ach_17",
-      "description": ""
+      "title_en": "Old School Treasure Hunt",
+      "title_zh": "老派寻宝",
+      "description_en": "Collect 5 Treasure Hoard rewards (Base game only)",
+      "description_zh": "收集 5 个藏宝奖励（仅主游戏）",
+      "description_source": "official-zh",
+      "title": "老派寻宝",
+      "description": "收集 5 个藏宝奖励（仅主游戏）"
     },
     {
       "api": "ACValhalla_Ach_18",
       "id": 18,
-      "title": "ACValhalla_Ach_18",
-      "description": ""
+      "title_en": "Skadi's Hobby",
+      "title_zh": "人形雪橇",
+      "description_en": "Perform a 150m slide in the snow",
+      "description_zh": "在雪上持续滑行 150 米",
+      "description_source": "official-zh",
+      "title": "人形雪橇",
+      "description": "在雪上持续滑行 150 米"
     },
     {
       "api": "ACValhalla_Ach_19",
       "id": 19,
-      "title": "ACValhalla_Ach_19",
-      "description": ""
+      "title_en": "Witch Hunter",
+      "title_zh": "猎巫人",
+      "description_en": "Defeat one Daughter of Lerion",
+      "description_zh": "击败一名李尔王之女",
+      "description_source": "official-zh",
+      "title": "猎巫人",
+      "description": "击败一名李尔王之女"
     },
     {
       "api": "ACValhalla_Ach_20",
       "id": 20,
-      "title": "ACValhalla_Ach_20",
-      "description": ""
+      "title_en": "Equine Attack",
+      "title_zh": "下马威",
+      "description_en": "Assassinate an enemy from your horse",
+      "description_zh": "从马上暗杀一名敌人",
+      "description_source": "official-zh",
+      "title": "下马威",
+      "description": "从马上暗杀一名敌人"
     },
     {
       "api": "ACValhalla_Ach_21",
       "id": 21,
-      "title": "ACValhalla_Ach_21",
-      "description": ""
+      "title_en": "Silent Viking",
+      "title_zh": "沉默的维京人",
+      "description_en": "Assassinate 10 enemies in a row without triggering a conflict",
+      "description_zh": "在不引发战斗的情况下连续暗杀 10 名敌人",
+      "description_source": "official-zh",
+      "title": "沉默的维京人",
+      "description": "在不引发战斗的情况下连续暗杀 10 名敌人"
     },
     {
       "api": "ACValhalla_Ach_22",
       "id": 22,
-      "title": "ACValhalla_Ach_22",
-      "description": ""
+      "title_en": "Everyday Life",
+      "title_zh": "日常生活",
+      "description_en": "Complete 10 World Events",
+      "description_zh": "完成 10 场世界事件",
+      "description_source": "official-zh",
+      "title": "日常生活",
+      "description": "完成 10 场世界事件"
     },
     {
       "api": "ACValhalla_Ach_23",
       "id": 23,
-      "title": "ACValhalla_Ach_23",
-      "description": ""
+      "title_en": "Overdesign II",
+      "title_zh": "过度算计 2",
+      "description_en": "While on fire during a fight, kill 3 hard difficulty soldiers without breaking their shields",
+      "description_zh": "在战斗中，以着火状态杀死 3 名高难度士兵且不击破其盾牌",
+      "description_source": "official-zh",
+      "title": "过度算计 2",
+      "description": "在战斗中，以着火状态杀死 3 名高难度士兵且不击破其盾牌"
     },
     {
       "api": "ACValhalla_Ach_24",
       "id": 24,
-      "title": "ACValhalla_Ach_24",
-      "description": ""
+      "title_en": "Completionist All the Way!",
+      "title_zh": "完美主义万岁！",
+      "description_en": "Complete all territories",
+      "description_zh": "完成所有领土任务",
+      "description_source": "official-zh",
+      "title": "完美主义万岁！",
+      "description": "完成所有领土任务"
     },
     {
       "api": "ACValhalla_Ach_25",
       "id": 25,
-      "title": "ACValhalla_Ach_25",
-      "description": ""
+      "title_en": "Row Rage",
+      "title_zh": "破浪狂怒",
+      "description_en": "Ram and destroy 5 boats in under 2 minutes with your longship (Base game only)",
+      "description_zh": "驾驶长船在 2 分钟内撞毁 5 艘船（仅主游戏）",
+      "description_source": "official-zh",
+      "title": "破浪狂怒",
+      "description": "驾驶长船在 2 分钟内撞毁 5 艘船（仅主游戏）"
     },
     {
       "api": "ACValhalla_Ach_26",
       "id": 26,
-      "title": "ACValhalla_Ach_26",
-      "description": ""
+      "title_en": "We're in the End Game Now",
+      "title_zh": "迈入终局",
+      "description_en": "Reach Power 280",
+      "description_zh": "强度达到 280",
+      "description_source": "official-zh",
+      "title": "迈入终局",
+      "description": "强度达到 280"
     },
     {
       "api": "ACValhalla_Ach_27",
       "id": 27,
-      "title": "ACValhalla_Ach_27",
-      "description": ""
+      "title_en": "A Picture of Grace",
+      "title_zh": "画风优雅",
+      "description_en": "Run through 30 breakable objects",
+      "description_zh": "奔跑穿过 30 个可破坏物体",
+      "description_source": "official-zh",
+      "title": "画风优雅",
+      "description": "奔跑穿过 30 个可破坏物体"
     },
     {
       "api": "ACValhalla_Ach_28",
       "id": 28,
-      "title": "ACValhalla_Ach_28",
-      "description": ""
+      "title_en": "Builder",
+      "title_zh": "工匠",
+      "description_en": "Reach settlement level 3",
+      "description_zh": "居民地达到 3 级",
+      "description_source": "official-zh",
+      "title": "工匠",
+      "description": "居民地达到 3 级"
     },
     {
       "api": "ACValhalla_Ach_29",
       "id": 29,
-      "title": "ACValhalla_Ach_29",
-      "description": ""
+      "title_en": "Home Sweet Home",
+      "title_zh": "甜蜜的家",
+      "description_en": "Reach settlement level 6",
+      "description_zh": "居民地达到 6 级",
+      "description_source": "official-zh",
+      "title": "甜蜜的家",
+      "description": "居民地达到 6 级"
     },
     {
       "api": "ACValhalla_Ach_30",
       "id": 30,
-      "title": "ACValhalla_Ach_30",
-      "description": ""
+      "title_en": "Pioneer",
+      "title_zh": "开拓者",
+      "description_en": "Reach Vinland",
+      "description_zh": "抵达文兰",
+      "description_source": "official-zh",
+      "title": "开拓者",
+      "description": "抵达文兰"
     },
     {
       "api": "ACValhalla_Ach_31",
       "id": 31,
-      "title": "ACValhalla_Ach_31",
-      "description": ""
+      "title_en": "Home Decor",
+      "title_zh": "家居装饰",
+      "description_en": "Place an item on each settlement cosmetic spot (Base game only)",
+      "description_zh": "在居民地的每个装饰位都放置一份物品（仅主游戏）",
+      "description_source": "official-zh",
+      "title": "家居装饰",
+      "description": "在居民地的每个装饰位都放置一份物品（仅主游戏）"
     },
     {
       "api": "ACValhalla_Ach_32",
       "id": 32,
-      "title": "ACValhalla_Ach_32",
-      "description": ""
+      "title_en": "Not the Norse You're Looking For",
+      "title_zh": "找错人了",
+      "description_en": "Successfully pass close to a guard in a distrust area by blending with a group of monks",
+      "description_zh": "在不信任区内融入一群僧侣，近距离混过卫兵",
+      "description_source": "official-zh",
+      "title": "找错人了",
+      "description": "在不信任区内融入一群僧侣，近距离混过卫兵"
     },
     {
       "api": "ACValhalla_Ach_33",
       "id": 33,
-      "title": "ACValhalla_Ach_33",
-      "description": ""
+      "title_en": "Face My Might!",
+      "title_zh": "尝尝我的厉害！",
+      "description_en": "Equip 8 abilities",
+      "description_zh": "装备 8 项能力",
+      "description_source": "official-zh",
+      "title": "尝尝我的厉害！",
+      "description": "装备 8 项能力"
     },
     {
       "api": "ACValhalla_Ach_34",
       "id": 34,
-      "title": "ACValhalla_Ach_34",
-      "description": ""
+      "title_en": "Ultimate Refinement",
+      "title_zh": "臻于至强",
+      "description_en": "Fully upgrade and enhance a piece of gear",
+      "description_zh": "将一项装备提升到满级",
+      "description_source": "official-zh",
+      "title": "臻于至强",
+      "description": "将一项装备提升到满级"
     },
     {
       "api": "ACValhalla_Ach_35",
       "id": 35,
-      "title": "ACValhalla_Ach_35",
-      "description": ""
+      "title_en": "Flying Eivor",
+      "title_zh": "飞天艾沃尔",
+      "description_en": "Get thrown 30 meters away by a destroyer or a housecarl",
+      "description_zh": "被毁灭者或侍卫扔出 30 米距离",
+      "description_source": "official-zh",
+      "title": "飞天艾沃尔",
+      "description": "被毁灭者或侍卫扔出 30 米距离"
     },
     {
       "api": "ACValhalla_Ach_36",
       "id": 36,
-      "title": "ACValhalla_Ach_36",
-      "description": ""
+      "title_en": "Twinkle Twinkle",
+      "title_zh": "一闪一闪亮晶晶",
+      "description_en": "Release a firefly in your settlement",
+      "description_zh": "在你的居民地中释放一只萤火虫",
+      "description_source": "official-zh",
+      "title": "一闪一闪亮晶晶",
+      "description": "在你的居民地中释放一只萤火虫"
     },
     {
       "api": "ACValhalla_Ach_37",
       "id": 37,
-      "title": "ACValhalla_Ach_37",
-      "description": ""
+      "title_en": "Archaeologist",
+      "title_zh": "考古学家",
+      "description_en": "Complete all Roman collector challenges",
+      "description_zh": "完成所有罗马收藏家挑战",
+      "description_source": "official-zh",
+      "title": "考古学家",
+      "description": "完成所有罗马收藏家挑战"
     },
     {
       "api": "ACValhalla_Ach_38",
       "id": 38,
-      "title": "ACValhalla_Ach_38",
-      "description": ""
+      "title_en": "Orlog Champion",
+      "title_zh": "命运之戏冠军",
+      "description_en": "Beat all the Orlog players",
+      "description_zh": "打败所有命运之戏玩家",
+      "description_source": "official-zh",
+      "title": "命运之戏冠军",
+      "description": "打败所有命运之戏玩家"
     },
     {
       "api": "ACValhalla_Ach_39",
       "id": 39,
-      "title": "ACValhalla_Ach_39",
-      "description": ""
+      "title_en": "Good Catch!",
+      "title_zh": "上钩了！",
+      "description_en": "Catch a fish of each type using the fishing line",
+      "description_zh": "用钓鱼绳钓起每一种类型的鱼",
+      "description_source": "official-zh",
+      "title": "上钩了！",
+      "description": "用钓鱼绳钓起每一种类型的鱼"
     },
     {
       "api": "ACValhalla_Ach_40",
       "id": 40,
-      "title": "ACValhalla_Ach_40",
-      "description": ""
+      "title_en": "Full Mastery",
+      "title_zh": "样样精通",
+      "description_en": "Spend your first Mastery point",
+      "description_zh": "首次花费特长点数",
+      "description_source": "official-zh",
+      "title": "样样精通",
+      "description": "首次花费特长点数"
     },
     {
       "api": "ACValhalla_Ach_41",
       "id": 41,
-      "title": "ACValhalla_Ach_41",
-      "description": ""
+      "title_en": "Is There Anybody Out There?",
+      "title_zh": "外边有人吗？",
+      "description_en": "Light the unlit braziers on Hadrian's Wall",
+      "description_zh": "点燃哈德良长城上未点燃的火盆",
+      "description_source": "official-zh",
+      "title": "外边有人吗？",
+      "description": "点燃哈德良长城上未点燃的火盆"
     },
     {
       "api": "ACValhalla_Ach_42",
       "id": 42,
-      "title": "ACValhalla_Ach_42",
-      "description": ""
+      "title_en": "Slam Master",
+      "title_zh": "大满贯",
+      "description_en": "Complete all the flytings",
+      "description_zh": "完成所有斗句",
+      "description_source": "official-zh",
+      "title": "大满贯",
+      "description": "完成所有斗句"
     },
     {
       "api": "ACValhalla_Ach_43",
       "id": 43,
-      "title": "ACValhalla_Ach_43",
-      "description": ""
+      "title_en": "Caladfwlch",
+      "title_zh": "石中剑",
+      "description_en": "Draw Excalibur from the Stone",
+      "description_zh": "将誓约胜利之剑从石中拔出",
+      "description_source": "official-zh",
+      "title": "石中剑",
+      "description": "将誓约胜利之剑从石中拔出"
     },
     {
       "api": "ACValhalla_Ach_44",
       "id": 44,
-      "title": "ACValhalla_Ach_44",
-      "description": ""
+      "title_en": "It's Not a Bug, It's a Feature!",
+      "title_zh": "这不叫出错，叫特色！",
+      "description_en": "Complete your first Animus Anomaly",
+      "description_zh": "首次完成 Animus 进程异常",
+      "description_source": "official-zh",
+      "title": "这不叫出错，叫特色！",
+      "description": "首次完成 Animus 进程异常"
     },
     {
       "api": "ACValhalla_Ach_45",
       "id": 45,
-      "title": "ACValhalla_Ach_45",
-      "description": ""
+      "title_en": "Seahorse",
+      "title_zh": "“海马”",
+      "description_en": "Swim a total of 3km with the horse",
+      "description_zh": "与坐骑游泳累计 3 公里",
+      "description_source": "official-zh",
+      "title": "“海马”",
+      "description": "与坐骑游泳累计 3 公里"
     },
     {
       "api": "ACValhalla_Ach_46",
       "id": 46,
-      "title": "ACValhalla_Ach_46",
-      "description": ""
+      "title_en": "The Hidden Truth",
+      "title_zh": "隐藏的真相",
+      "description_en": "Obtain all video fragments and watch the hidden truth video",
+      "description_zh": "收集所有视频碎片并观看隐藏的真相视频",
+      "description_source": "official-zh",
+      "title": "隐藏的真相",
+      "description": "收集所有视频碎片并观看隐藏的真相视频"
     },
     {
       "api": "ACValhalla_Ach_47",
       "id": 47,
-      "title": "ACValhalla_Ach_47",
-      "description": ""
+      "title_en": "Master Hunter",
+      "title_zh": "狩猎大师",
+      "description_en": "Defeat all Alpha animals (Base game only)",
+      "description_zh": "击败所有动物领袖（仅主游戏）",
+      "description_source": "official-zh",
+      "title": "狩猎大师",
+      "description": "击败所有动物领袖（仅主游戏）"
     },
     {
       "api": "ACValhalla_Ach_48",
       "id": 48,
-      "title": "ACValhalla_Ach_48",
-      "description": ""
+      "title_en": "Dreamcatcher",
+      "title_zh": "捕梦者",
+      "description_en": "Destroy 10 Curse Symbols (Base game only)",
+      "description_zh": "摧毁 10 个诅咒标记（仅主游戏）",
+      "description_source": "official-zh",
+      "title": "捕梦者",
+      "description": "摧毁 10 个诅咒标记（仅主游戏）"
     },
     {
       "api": "ACValhalla_Ach_49",
       "id": 49,
-      "title": "ACValhalla_Ach_49",
-      "description": ""
+      "title_en": "Godly Reward",
+      "title_zh": "神级奖赏",
+      "description_en": "Obtain Thor's Helmet",
+      "description_zh": "获得索尔的头盔",
+      "description_source": "official-zh",
+      "title": "神级奖赏",
+      "description": "获得索尔的头盔"
     },
     {
       "api": "ACValhalla_Ach_50",
       "id": 50,
-      "title": "ACValhalla_Ach_50",
-      "description": ""
+      "title_en": "Worthy",
+      "title_zh": "够格",
+      "description_en": "Wield Mjolnir",
+      "description_zh": "使用妙尔尼尔",
+      "description_source": "official-zh",
+      "title": "够格",
+      "description": "使用妙尔尼尔"
     },
     {
       "api": "ACValhalla_Ach_51",
       "id": 51,
-      "title": "ACValhalla_Ach_51",
-      "description": ""
+      "title_en": "Irish Legend",
+      "title_zh": "爱尔兰传奇",
+      "description_en": "Complete all territories of Ireland (Wrath of the Druids).",
+      "description_zh": "完成爱尔兰的所有领土任务。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "爱尔兰传奇",
+      "description": "完成爱尔兰的所有领土任务。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_52",
       "id": 52,
-      "title": "ACValhalla_Ach_52",
-      "description": ""
+      "title_en": "Ireland's Deliverance",
+      "title_zh": "爱尔兰的救赎",
+      "description_en": "Complete the Wrath of the Druids campaign (Wrath of the Druids).",
+      "description_zh": "完成德鲁伊之怒剧情战役。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "爱尔兰的救赎",
+      "description": "完成德鲁伊之怒剧情战役。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_53",
       "id": 53,
-      "title": "ACValhalla_Ach_53",
-      "description": ""
+      "title_en": "Dawn of the Druids",
+      "title_zh": "德鲁伊的黎明",
+      "description_en": "Collect all the amber shards for Deirdre (Wrath of the Druids).",
+      "description_zh": "为迪尔德丽收集全部琥珀碎片。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "德鲁伊的黎明",
+      "description": "为迪尔德丽收集全部琥珀碎片。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_54",
       "id": 54,
-      "title": "ACValhalla_Ach_54",
-      "description": ""
+      "title_en": "Like a Druid",
+      "title_zh": "正牌德鲁伊",
+      "description_en": "Complete a Trial of the Morrigan (Wrath of the Druids).",
+      "description_zh": "完成一项莫里甘的试炼。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "正牌德鲁伊",
+      "description": "完成一项莫里甘的试炼。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_55",
       "id": 55,
-      "title": "ACValhalla_Ach_55",
-      "description": ""
+      "title_en": "All Roads Lead to Dublin",
+      "title_zh": "条条大路通都柏林",
+      "description_en": "Reach the max level of Dublin Renown (Wrath of the Druids).",
+      "description_zh": "都柏林声望达到最高等级。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "条条大路通都柏林",
+      "description": "都柏林声望达到最高等级。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_56",
       "id": 56,
-      "title": "ACValhalla_Ach_56",
-      "description": ""
+      "title_en": "The Legend of St. Patrick",
+      "title_zh": "圣帕特里克的传说",
+      "description_en": "Kill the only snake in Ireland (Wrath of the Druids).",
+      "description_zh": "杀死爱尔兰唯一的一条蛇。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "圣帕特里克的传说",
+      "description": "杀死爱尔兰唯一的一条蛇。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_57",
       "id": 57,
-      "title": "ACValhalla_Ach_57",
-      "description": ""
+      "title_en": "King’s Maker",
+      "title_zh": "为王效力",
+      "description_en": "Complete 10 Royal Demands (Wrath of the Druids).",
+      "description_zh": "完成 10 个皇家命令。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "为王效力",
+      "description": "完成 10 个皇家命令。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_58",
       "id": 58,
-      "title": "ACValhalla_Ach_58",
-      "description": ""
+      "title_en": "Double Trouble",
+      "title_zh": "祸事成双",
+      "description_en": "Equip a Sickle in both hands (Wrath of the Druids).",
+      "description_zh": "双手各装备一把镰刀。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "祸事成双",
+      "description": "双手各装备一把镰刀。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_59",
       "id": 59,
-      "title": "ACValhalla_Ach_59",
-      "description": ""
+      "title_en": "Decked Out",
+      "title_zh": "全副武装",
+      "description_en": "Find the full Dublin Champion armor set (Wrath of the Druids).",
+      "description_zh": "找到全套都柏林勇士护甲套装。（德鲁伊之怒）",
+      "description_source": "official-zh",
+      "title": "全副武装",
+      "description": "找到全套都柏林勇士护甲套装。（德鲁伊之怒）"
     },
     {
       "api": "ACValhalla_Ach_60",
       "id": 60,
-      "title": "ACValhalla_Ach_60",
-      "description": ""
+      "title_en": "All That Glitters",
+      "title_zh": "金光闪闪",
+      "description_en": "Get your first Gold Medal in Mastery Challenge (Part 1)",
+      "description_zh": "在特长挑战（第一部分）中获得你的首枚金牌",
+      "description_source": "official-zh",
+      "title": "金光闪闪",
+      "description": "在特长挑战（第一部分）中获得你的首枚金牌"
     },
     {
       "api": "ACValhalla_Ach_61",
       "id": 61,
-      "title": "ACValhalla_Ach_61",
-      "description": ""
+      "title_en": "A True Master",
+      "title_zh": "正牌大师",
+      "description_en": "Earn all Gold Medals available in Mastery Challenge (Part 1)",
+      "description_zh": "在特长挑战（第一部分）中获得所有可得的金牌",
+      "description_source": "official-zh",
+      "title": "正牌大师",
+      "description": "在特长挑战（第一部分）中获得所有可得的金牌"
     },
     {
       "api": "ACValhalla_Ach_62",
       "id": 62,
-      "title": "ACValhalla_Ach_62",
-      "description": ""
+      "title_en": "Do What Is Right",
+      "title_zh": "正行",
+      "description_en": "Complete the Siege of Paris campaign (The Siege of Paris).",
+      "description_zh": "完成围攻巴黎剧情。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "正行",
+      "description": "完成围攻巴黎剧情。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_63",
       "id": 63,
-      "title": "ACValhalla_Ach_63",
-      "description": ""
+      "title_en": "Know What Is Right",
+      "title_zh": "正知",
+      "description_en": "Complete all territories of Francia (The Siege of Paris).",
+      "description_zh": "完成法兰克的所有领土任务。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "正知",
+      "description": "完成法兰克的所有领土任务。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_64",
       "id": 64,
-      "title": "ACValhalla_Ach_64",
-      "description": ""
+      "title_en": "We Nobles Three",
+      "title_zh": "三贵族",
+      "description_en": "Defeat all three Frankish Nobles (The Siege of Paris).",
+      "description_zh": "击败全部三名法兰克贵族。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "三贵族",
+      "description": "击败全部三名法兰克贵族。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_65",
       "id": 65,
-      "title": "ACValhalla_Ach_65",
-      "description": ""
+      "title_en": "Vive la Résistance",
+      "title_zh": "革命万岁",
+      "description_en": "Reach maximum Infamy in the Rebel Missions (The Siege of Paris).",
+      "description_zh": "在反抗军任务中获得最大恶名。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "革命万岁",
+      "description": "在反抗军任务中获得最大恶名。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_66",
       "id": 66,
-      "title": "ACValhalla_Ach_66",
-      "description": ""
+      "title_en": "Future Past",
+      "title_zh": "未来往日",
+      "description_en": "Enter the Assassin Bureau in Francia (The Siege of Paris).",
+      "description_zh": "进入法兰克的刺客据点。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "未来往日",
+      "description": "进入法兰克的刺客据点。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_67",
       "id": 67,
-      "title": "ACValhalla_Ach_67",
-      "description": ""
+      "title_en": "Bad Bull",
+      "title_zh": "恶牛",
+      "description_en": "Defeat the Ghost Auroch Boss (The Siege of Paris).",
+      "description_zh": "击败野牛之魂头目。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "恶牛",
+      "description": "击败野牛之魂头目。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_68",
       "id": 68,
-      "title": "ACValhalla_Ach_68",
-      "description": ""
+      "title_en": "Vendange",
+      "title_zh": "收割",
+      "description_en": "Kill an enemy with a scythe while wearing the full Reaper armor set (The Siege of Paris).",
+      "description_zh": "穿着全套死神护甲，使用镰刃杀死一名敌人。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "收割",
+      "description": "穿着全套死神护甲，使用镰刃杀死一名敌人。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_69",
       "id": 69,
-      "title": "ACValhalla_Ach_69",
-      "description": ""
+      "title_en": "Pat the Cats",
+      "title_zh": "笑摸猫头",
+      "description_en": "Pat all the cats in Evreux (The Siege of Paris).",
+      "description_zh": "抚摸埃夫勒的每只小猫。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "笑摸猫头",
+      "description": "抚摸埃夫勒的每只小猫。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_70",
       "id": 70,
-      "title": "ACValhalla_Ach_70",
-      "description": ""
+      "title_en": "Lèse-majesté",
+      "title_zh": "违逆王权",
+      "description_en": "Complete 10 Rebel Missions (The Siege of Paris).",
+      "description_zh": "完成 10 个反抗军任务。（围攻巴黎）",
+      "description_source": "official-zh",
+      "title": "违逆王权",
+      "description": "完成 10 个反抗军任务。（围攻巴黎）"
     },
     {
       "api": "ACValhalla_Ach_71",
       "id": 71,
-      "title": "ACValhalla_Ach_71",
-      "description": ""
+      "title_en": "Spelunker",
+      "title_zh": "墓穴探险者",
+      "description_en": "Complete one Tomb of the Fallen",
+      "description_zh": "完成一处陨落者之墓",
+      "description_source": "official-zh",
+      "title": "墓穴探险者",
+      "description": "完成一处陨落者之墓"
     },
     {
       "api": "ACValhalla_Ach_72",
       "id": 72,
-      "title": "ACValhalla_Ach_72",
-      "description": ""
+      "title_en": "Crypt-ologist",
+      "title_zh": "探墓专家",
+      "description_en": "Complete three Tombs of the Fallen",
+      "description_zh": "完成三处陨落者之墓",
+      "description_source": "official-zh",
+      "title": "探墓专家",
+      "description": "完成三处陨落者之墓"
     },
     {
       "api": "ACValhalla_Ach_73",
       "id": 73,
-      "title": "ACValhalla_Ach_73",
-      "description": ""
+      "title_en": "Over the Hills…",
+      "title_zh": "翻山越岭",
+      "description_en": "Complete all territories of Svartalfheim (Dawn of Ragnarök)",
+      "description_zh": "完成瓦特阿尔海姆的所有领土任务。（末日曙光）",
+      "description_source": "official-zh",
+      "title": "翻山越岭",
+      "description": "完成瓦特阿尔海姆的所有领土任务。（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_74",
       "id": 74,
-      "title": "ACValhalla_Ach_74",
-      "description": ""
+      "title_en": "Ashes of Svartalfheim",
+      "title_zh": "瓦特阿尔海姆的余烬",
+      "description_en": "Complete the Dawn of Ragnarök campaign (Dawn of Ragnarök)",
+      "description_zh": "完成《末日曙光》剧情。（末日曙光）",
+      "description_source": "official-zh",
+      "title": "瓦特阿尔海姆的余烬",
+      "description": "完成《末日曙光》剧情。（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_75",
       "id": 75,
-      "title": "ACValhalla_Ach_75",
-      "description": ""
+      "title_en": "Hugr Incarnate",
+      "title_zh": "灵魂转生",
+      "description_en": "Fully upgrade the Hugr-Rip (Dawn of Ragnarök)",
+      "description_zh": "将夺魄护腕提升到满级（末日曙光）",
+      "description_source": "official-zh",
+      "title": "灵魂转生",
+      "description": "将夺魄护腕提升到满级（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_76",
       "id": 76,
-      "title": "ACValhalla_Ach_76",
-      "description": ""
+      "title_en": "Expert Storyteller",
+      "title_zh": "专业说书人",
+      "description_en": "Tell Kára a Tale with at least four Boasts (Dawn of Ragnarök)",
+      "description_zh": "向卡拉讲述传说，并使用至少四种炫耀（末日曙光）",
+      "description_source": "official-zh",
+      "title": "专业说书人",
+      "description": "向卡拉讲述传说，并使用至少四种炫耀（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_77",
       "id": 77,
-      "title": "ACValhalla_Ach_77",
-      "description": ""
+      "title_en": "It's All in the Wrist",
+      "title_zh": "全靠腕力",
+      "description_en": "Kill 30 enemies with an Atgeir (Dawn of Ragnarök)",
+      "description_zh": "用戟杀死 30 名敌人（末日曙光）",
+      "description_source": "official-zh",
+      "title": "全靠腕力",
+      "description": "用戟杀死 30 名敌人（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_78",
       "id": 78,
-      "title": "ACValhalla_Ach_78",
-      "description": ""
+      "title_en": "Aesir Spelunker",
+      "title_zh": "阿萨墓穴探险者",
+      "description_en": "Discover all Shelters (Dawn of Ragnarök)",
+      "description_zh": "发现所有避难所（末日曙光）",
+      "description_source": "official-zh",
+      "title": "阿萨墓穴探险者",
+      "description": "发现所有避难所（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_79",
       "id": 79,
-      "title": "ACValhalla_Ach_79",
-      "description": ""
+      "title_en": "Motsognir's Blessing",
+      "title_zh": "摩索尼尔的祝福",
+      "description_en": "Purify Hreidmar's Cursed Armor (Dawn of Ragnarök)",
+      "description_zh": "净化赫瑞德玛诅咒护甲（末日曙光）",
+      "description_source": "official-zh",
+      "title": "摩索尼尔的祝福",
+      "description": "净化赫瑞德玛诅咒护甲（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_80",
       "id": 80,
-      "title": "ACValhalla_Ach_80",
-      "description": ""
+      "title_en": "See No Evil",
+      "title_zh": "非礼勿视",
+      "description_en": "Teleport-Assassinate two enemies and fly away without being detected (Dawn of Ragnarök)",
+      "description_zh": "在不被人察觉的情况下，传送暗杀两名敌人然后飞走（末日曙光）",
+      "description_source": "official-zh",
+      "title": "非礼勿视",
+      "description": "在不被人察觉的情况下，传送暗杀两名敌人然后飞走（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_81",
       "id": 81,
-      "title": "ACValhalla_Ach_81",
-      "description": ""
+      "title_en": "Flying Fortress",
+      "title_zh": "飞行堡垒",
+      "description_en": "Reach a Muspelheim Monolith (Dawn of Ragnarök)",
+      "description_zh": "抵达穆斯贝尔海姆巨石（末日曙光）",
+      "description_source": "official-zh",
+      "title": "飞行堡垒",
+      "description": "抵达穆斯贝尔海姆巨石（末日曙光）"
     },
     {
       "api": "ACValhalla_Ach_82",
       "id": 82,
-      "title": "ACValhalla_Ach_82",
-      "description": ""
+      "title_en": "Full Master",
+      "title_zh": "特长全能",
+      "description_en": "Earn all Gold Medals available in Mastery Challenge",
+      "description_zh": "在特长挑战中获得所有可得的金牌",
+      "description_source": "official-zh",
+      "title": "特长全能",
+      "description": "在特长挑战中获得所有可得的金牌"
     },
     {
       "api": "ACValhalla_Ach_83",
       "id": 83,
-      "title": "ACValhalla_Ach_83",
-      "description": ""
+      "title_en": "Sacrificial Victory",
+      "title_zh": "祭祀胜利",
+      "description_en": "Defeat Hel with the Draugr's Toll Outfit equipped (The Forgotten Saga)",
+      "description_zh": "装备尸鬼负担神装击败海拉（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "祭祀胜利",
+      "description": "装备尸鬼负担神装击败海拉（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_84",
       "id": 84,
-      "title": "ACValhalla_Ach_84",
-      "description": ""
+      "title_en": "Freedom Fighter",
+      "title_zh": "自由斗士",
+      "description_en": "Reunite the dead within Kaldstad, Døkkerland and Nidheim (The Forgotten Saga)",
+      "description_zh": "让卡兹塔德、多克兰和尼德海姆的死者团聚起来（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "自由斗士",
+      "description": "让卡兹塔德、多克兰和尼德海姆的死者团聚起来（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_85",
       "id": 85,
-      "title": "ACValhalla_Ach_85",
-      "description": ""
+      "title_en": "Pure of Heart",
+      "title_zh": "纯洁之心",
+      "description_en": "Defeat Nidhogg without using an Elk Shrine (The Forgotten Saga)",
+      "description_zh": "在不使用麋鹿圣坛的情况下击败尼德霍格（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "纯洁之心",
+      "description": "在不使用麋鹿圣坛的情况下击败尼德霍格（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_86",
       "id": 86,
-      "title": "ACValhalla_Ach_86",
-      "description": ""
+      "title_en": "Crossing Dókkerland",
+      "title_zh": "穿越多克兰",
+      "description_en": "Complete all encounters in Dókkerland (The Forgotten Saga)",
+      "description_zh": "完成多克兰的所有遭遇（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "穿越多克兰",
+      "description": "完成多克兰的所有遭遇（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_87",
       "id": 87,
-      "title": "ACValhalla_Ach_87",
-      "description": ""
+      "title_en": "High Kick",
+      "title_zh": "高踢",
+      "description_en": "Knock 10 enemies off of ledges using the Kick of Tyr Ability (The Forgotten Saga)",
+      "description_zh": "使用提尔猛踢能力把 10 个敌人踢下高处（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "高踢",
+      "description": "使用提尔猛踢能力把 10 个敌人踢下高处（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_88",
       "id": 88,
-      "title": "ACValhalla_Ach_88",
-      "description": ""
+      "title_en": "Royal Treatment",
+      "title_zh": "皇室待遇",
+      "description_en": "Find Hel's Majordomo (The Forgotten Saga)",
+      "description_zh": "找到海拉的家臣（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "皇室待遇",
+      "description": "找到海拉的家臣（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_89",
       "id": 89,
-      "title": "ACValhalla_Ach_89",
-      "description": ""
+      "title_en": "A Favored Customer",
+      "title_zh": "恩惠之客",
+      "description_en": "Buy all of Nar's Favors at least once (The Forgotten Saga)",
+      "description_zh": "购买纳尔的所有恩惠至少一次（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "恩惠之客",
+      "description": "购买纳尔的所有恩惠至少一次（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_90",
       "id": 90,
-      "title": "ACValhalla_Ach_90",
-      "description": ""
+      "title_en": "The Queen's Fall",
+      "title_zh": "女王陨落",
+      "description_en": "Defeat Hel, ruler of Niflheim (The Forgotten Saga)",
+      "description_zh": "击败尼福尔海姆之主，海拉（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "女王陨落",
+      "description": "击败尼福尔海姆之主，海拉（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_91",
       "id": 91,
-      "title": "ACValhalla_Ach_91",
-      "description": ""
+      "title_en": "Returning to the Roots",
+      "title_zh": "回归本源",
+      "description_en": "Return to Odin's Camp for the first time (The Forgotten Saga)",
+      "description_zh": "首次回到奥丁的营地（遗忘传说）",
+      "description_source": "official-zh",
+      "title": "回归本源",
+      "description": "首次回到奥丁的营地（遗忘传说）"
     },
     {
       "api": "ACValhalla_Ach_92",
       "id": 92,
-      "title": "ACValhalla_Ach_92",
-      "description": ""
+      "title_en": "Heroes of Ancient Britain",
+      "title_zh": "古代不列颠英雄",
+      "description_en": "Complete all Tombs of the Fallen",
+      "description_zh": "完成所有陨落者之墓",
+      "description_source": "official-zh",
+      "title": "古代不列颠英雄",
+      "description": "完成所有陨落者之墓"
     },
     {
       "api": "ACValhalla_Ach_93",
       "id": 93,
-      "title": "ACValhalla_Ach_93",
-      "description": ""
+      "title_en": "Cycle of Renewal",
+      "title_zh": "复苏轮回",
+      "description_en": "Complete the main story in New Game+ ",
+      "description_zh": "在 New Game+ 中完成主线剧情",
+      "description_source": "official-zh",
+      "title": "复苏轮回",
+      "description": "在 New Game+ 中完成主线剧情"
     },
     {
       "api": "ACValhalla_Ach_94",
       "id": 94,
-      "title": "ACValhalla_Ach_94",
-      "description": ""
+      "title_en": "Ivaldi's Heir",
+      "title_zh": "伊瓦地的继承者",
+      "description_en": "Fully upgrade any piece of Divine Gear",
+      "description_zh": "将任意一件神圣品质装备升至满级",
+      "description_source": "official-zh",
+      "title": "伊瓦地的继承者",
+      "description": "将任意一件神圣品质装备升至满级"
     }
   ],
   "3159330": [
     {
       "api": "ACShadows_Ach_1",
       "id": 1,
-      "title": "ACShadows_Ach_1",
-      "description": ""
+      "title_en": "Prologue",
+      "title_zh": "揭幕",
+      "description_en": "Complete the Prologue",
+      "description_zh": "完成序幕",
+      "description_source": "official-zh",
+      "title": "揭幕",
+      "description": "完成序幕"
     },
     {
       "api": "ACShadows_Ach_2",
       "id": 2,
-      "title": "ACShadows_Ach_2",
-      "description": ""
+      "title_en": "A New League Rises",
+      "title_zh": "新联盟的诞生",
+      "description_en": "Complete Act 1 of the main story",
+      "description_zh": "完成主线剧情第一幕",
+      "description_source": "official-zh",
+      "title": "新联盟的诞生",
+      "description": "完成主线剧情第一幕"
     },
     {
       "api": "ACShadows_Ach_3",
       "id": 3,
-      "title": "ACShadows_Ach_3",
-      "description": ""
+      "title_en": "An Oath Fulfilled",
+      "title_zh": "誓言的兑现",
+      "description_en": "Complete Act 2 of the main story",
+      "description_zh": "完成主线剧情第二幕",
+      "description_source": "official-zh",
+      "title": "誓言的兑现",
+      "description": "完成主线剧情第二幕"
     },
     {
       "api": "ACShadows_Ach_4",
       "id": 4,
-      "title": "ACShadows_Ach_4",
-      "description": ""
+      "title_en": "Fall of the Shinbakufu",
+      "title_zh": "真幕府的覆灭",
+      "description_en": "Complete Act 3 of the main story",
+      "description_zh": "完成主线剧情第三幕",
+      "description_source": "official-zh",
+      "title": "真幕府的覆灭",
+      "description": "完成主线剧情第三幕"
     },
     {
       "api": "ACShadows_Ach_5",
       "id": 5,
-      "title": "ACShadows_Ach_5",
-      "description": ""
+      "title_en": "Epilogue",
+      "title_zh": "终曲",
+      "description_en": "Complete the Epilogue",
+      "description_zh": "完成终幕",
+      "description_source": "official-zh",
+      "title": "终曲",
+      "description": "完成终幕"
     },
     {
       "api": "ACShadows_Ach_6",
       "id": 6,
-      "title": "ACShadows_Ach_6",
-      "description": ""
+      "title_en": "Death Blossom",
+      "title_zh": "死亡绽放",
+      "description_en": "Defeat all Shinbakufu",
+      "description_zh": "击败全部真幕府人物",
+      "description_source": "official-zh",
+      "title": "死亡绽放",
+      "description": "击败全部真幕府人物"
     },
     {
       "api": "ACShadows_Ach_7",
       "id": 7,
-      "title": "ACShadows_Ach_7",
-      "description": ""
+      "title_en": "The Thief",
+      "title_zh": "小贼",
+      "description_en": "Meet Gennojo",
+      "description_zh": "结识弦之丞",
+      "description_source": "official-zh",
+      "title": "小贼",
+      "description": "结识弦之丞"
     },
     {
       "api": "ACShadows_Ach_8",
       "id": 8,
-      "title": "ACShadows_Ach_8",
-      "description": ""
+      "title_en": "The Toxin Master",
+      "title_zh": "毒师",
+      "description_en": "Meet Oni-yuri",
+      "description_zh": "结识鬼百合",
+      "description_source": "official-zh",
+      "title": "毒师",
+      "description": "结识鬼百合"
     },
     {
       "api": "ACShadows_Ach_9",
       "id": 9,
-      "title": "ACShadows_Ach_9",
-      "description": ""
+      "title_en": "The Eager Assassin",
+      "title_zh": "心急刺客",
+      "description_en": "Meet Yagoro",
+      "description_zh": "结识弥五郎",
+      "description_source": "official-zh",
+      "title": "心急刺客",
+      "description": "结识弥五郎"
     },
     {
       "api": "ACShadows_Ach_10",
       "id": 10,
-      "title": "ACShadows_Ach_10",
-      "description": ""
+      "title_en": "The Ronin",
+      "title_zh": "浪人",
+      "description_en": "Meet Ibuki",
+      "description_zh": "结识伊吹",
+      "description_source": "official-zh",
+      "title": "浪人",
+      "description": "结识伊吹"
     },
     {
       "api": "ACShadows_Ach_11",
       "id": 11,
-      "title": "ACShadows_Ach_11",
-      "description": ""
+      "title_en": "The Warrior Monk",
+      "title_zh": "僧兵",
+      "description_en": "Meet Yaya",
+      "description_zh": "结识弥夜",
+      "description_source": "official-zh",
+      "title": "僧兵",
+      "description": "结识弥夜"
     },
     {
       "api": "ACShadows_Ach_12",
       "id": 12,
-      "title": "ACShadows_Ach_12",
-      "description": ""
+      "title_en": "The Sharpshooter",
+      "title_zh": "神射手",
+      "description_en": "Meet Katsuhime",
+      "description_zh": "结识胜姬",
+      "description_source": "official-zh",
+      "title": "神射手",
+      "description": "结识胜姬"
     },
     {
       "api": "ACShadows_Ach_13",
       "id": 13,
-      "title": "ACShadows_Ach_13",
-      "description": ""
+      "title_en": "Build Your League",
+      "title_zh": "千里之行始于足下",
+      "description_en": "Recruit your first ally",
+      "description_zh": "招募首位盟友",
+      "description_source": "official-zh",
+      "title": "千里之行始于足下",
+      "description": "招募首位盟友"
     },
     {
       "api": "ACShadows_Ach_14",
       "id": 14,
-      "title": "ACShadows_Ach_14",
-      "description": ""
+      "title_en": "Front of the Pack",
+      "title_zh": "中流砥柱",
+      "description_en": "Fully train an ally",
+      "description_zh": "完全训练一名盟友",
+      "description_source": "official-zh",
+      "title": "中流砥柱",
+      "description": "完全训练一名盟友"
     },
     {
       "api": "ACShadows_Ach_15",
       "id": 15,
-      "title": "ACShadows_Ach_15",
-      "description": ""
+      "title_en": "Art of Ninjutsu",
+      "title_zh": "忍之术",
+      "description_en": "Master the way of the shinobi",
+      "description_zh": "精通忍者之道",
+      "description_source": "official-zh",
+      "title": "忍之术",
+      "description": "精通忍者之道"
     },
     {
       "api": "ACShadows_Ach_16",
       "id": 16,
-      "title": "ACShadows_Ach_16",
-      "description": ""
+      "title_en": "Art of Kenjutsu",
+      "title_zh": "剑之术",
+      "description_en": "Master the way of the samurai",
+      "description_zh": "精通武士之道",
+      "description_source": "official-zh",
+      "title": "剑之术",
+      "description": "精通武士之道"
     },
     {
       "api": "ACShadows_Ach_17",
       "id": 17,
-      "title": "ACShadows_Ach_17",
-      "description": ""
+      "title_en": "Make it Personal",
+      "title_zh": "刻为己有",
+      "description_en": "Engrave your first weapon",
+      "description_zh": "铭刻你的首个武器",
+      "description_source": "official-zh",
+      "title": "刻为己有",
+      "description": "铭刻你的首个武器"
     },
     {
       "api": "ACShadows_Ach_18",
       "id": 18,
-      "title": "ACShadows_Ach_18",
-      "description": ""
+      "title_en": "Better than a Bucket",
+      "title_zh": "闪亮登场",
+      "description_en": "Equip legendary gear in all slots",
+      "description_zh": "在所有栏位中装备传奇装备",
+      "description_source": "official-zh",
+      "title": "闪亮登场",
+      "description": "在所有栏位中装备传奇装备"
     },
     {
       "api": "ACShadows_Ach_19",
       "id": 19,
-      "title": "ACShadows_Ach_19",
-      "description": ""
+      "title_en": "Limitless",
+      "title_zh": "强无止境",
+      "description_en": "Find a legendary piece of gear of each type",
+      "description_zh": "找到每种类型的传奇装备各一件",
+      "description_source": "official-zh",
+      "title": "强无止境",
+      "description": "找到每种类型的传奇装备各一件"
     },
     {
       "api": "ACShadows_Ach_20",
       "id": 20,
-      "title": "ACShadows_Ach_20",
-      "description": ""
+      "title_en": "In Case of Trouble",
+      "title_zh": "万无一失",
+      "description_en": "Fully upgrade your tools and ammunition",
+      "description_zh": "完全升级你的道具和弹药",
+      "description_source": "official-zh",
+      "title": "万无一失",
+      "description": "完全升级你的道具和弹药"
     },
     {
       "api": "ACShadows_Ach_21",
       "id": 21,
-      "title": "ACShadows_Ach_21",
-      "description": ""
+      "title_en": "Suture Self",
+      "title_zh": "饮食疗法",
+      "description_en": "Fully upgrade your rations",
+      "description_zh": "完全升级你的餐食",
+      "description_source": "official-zh",
+      "title": "饮食疗法",
+      "description": "完全升级你的餐食"
     },
     {
       "api": "ACShadows_Ach_22",
       "id": 22,
-      "title": "ACShadows_Ach_22",
-      "description": ""
+      "title_en": "Sometimes",
+      "title_zh": "马有失蹄",
+      "description_en": "Perform a landing roll",
+      "description_zh": "施展一次落地翻滚",
+      "description_source": "official-zh",
+      "title": "马有失蹄",
+      "description": "施展一次落地翻滚"
     },
     {
       "api": "ACShadows_Ach_23",
       "id": 23,
-      "title": "ACShadows_Ach_23",
-      "description": ""
+      "title_en": "Reeding is Fundamental",
+      "title_zh": "大隐隐于水",
+      "description_en": "Escape conflict by using a breathing reed to hide in shallow water",
+      "description_zh": "躲藏在浅水中并使用芦苇呼吸，可避免被敌人发现",
+      "description_source": "official-zh",
+      "title": "大隐隐于水",
+      "description": "躲藏在浅水中并使用芦苇呼吸，可避免被敌人发现"
     },
     {
       "api": "ACShadows_Ach_24",
       "id": 24,
-      "title": "ACShadows_Ach_24",
-      "description": ""
+      "title_en": "Just Your Shadow",
+      "title_zh": "只是你的影子罢了",
+      "description_en": "Distract the same enemy 3 times with shinobi bells",
+      "description_zh": "用忍者铃铛干扰同一名敌人3次",
+      "description_source": "official-zh",
+      "title": "只是你的影子罢了",
+      "description": "用忍者铃铛干扰同一名敌人3次"
     },
     {
       "api": "ACShadows_Ach_25",
       "id": 25,
-      "title": "ACShadows_Ach_25",
-      "description": ""
+      "title_en": "Hook, Line, and Swinger",
+      "title_zh": "脚不沾地",
+      "description_en": "Stay airborne by swinging from one grappling hook point to another",
+      "description_zh": "从一个抓钩点荡至另一个抓钩点，途中保持浮空",
+      "description_source": "official-zh",
+      "title": "脚不沾地",
+      "description": "从一个抓钩点荡至另一个抓钩点，途中保持浮空"
     },
     {
       "api": "ACShadows_Ach_26",
       "id": 26,
-      "title": "ACShadows_Ach_26",
-      "description": ""
+      "title_en": "Acrobatics",
+      "title_zh": "杂技",
+      "description_en": "Perform a leap of faith from a grappling hook swing",
+      "description_zh": "借助抓钩摇荡并施展一次信仰之跃",
+      "description_source": "official-zh",
+      "title": "杂技",
+      "description": "借助抓钩摇荡并施展一次信仰之跃"
     },
     {
       "api": "ACShadows_Ach_27",
       "id": 27,
-      "title": "ACShadows_Ach_27",
-      "description": ""
+      "title_en": "Leap of Fail",
+      "title_zh": "失败之跃",
+      "description_en": "Perform a leap of faith as Yasuke",
+      "description_zh": "用弥助施展一次信仰之跃",
+      "description_source": "official-zh",
+      "title": "失败之跃",
+      "description": "用弥助施展一次信仰之跃"
     },
     {
       "api": "ACShadows_Ach_28",
       "id": 28,
-      "title": "ACShadows_Ach_28",
-      "description": ""
+      "title_en": "Adept Shinobi",
+      "title_zh": "初忍",
+      "description_en": "Perform your first assassination",
+      "description_zh": "完成首次暗杀",
+      "description_source": "official-zh",
+      "title": "初忍",
+      "description": "完成首次暗杀"
     },
     {
       "api": "ACShadows_Ach_29",
       "id": 29,
-      "title": "ACShadows_Ach_29",
-      "description": ""
+      "title_en": "Master Shinobi",
+      "title_zh": "至忍",
+      "description_en": "Assassinate an enemy through a shoji door",
+      "description_zh": "隔障子门暗杀一名敌人",
+      "description_source": "official-zh",
+      "title": "至忍",
+      "description": "隔障子门暗杀一名敌人"
     },
     {
       "api": "ACShadows_Ach_30",
       "id": 30,
-      "title": "ACShadows_Ach_30",
-      "description": ""
+      "title_en": "Unseen",
+      "title_zh": "无人知晓",
+      "description_en": "Perform 5 assassinations in a row without being noticed or entering combat",
+      "description_zh": "连续施展5次暗杀，且不被人察觉或进入战斗状态",
+      "description_source": "official-zh",
+      "title": "无人知晓",
+      "description": "连续施展5次暗杀，且不被人察觉或进入战斗状态"
     },
     {
       "api": "ACShadows_Ach_31",
       "id": 31,
-      "title": "ACShadows_Ach_31",
-      "description": ""
+      "title_en": "Giant Slayer",
+      "title_zh": "巨人杀手",
+      "description_en": "Assassinate a powerful guardian in one go",
+      "description_zh": "单次挑战即成功暗杀一名强大捍卫者",
+      "description_source": "official-zh",
+      "title": "巨人杀手",
+      "description": "单次挑战即成功暗杀一名强大捍卫者"
     },
     {
       "api": "ACShadows_Ach_32",
       "id": 32,
-      "title": "ACShadows_Ach_32",
-      "description": ""
+      "title_en": "Adept Samurai",
+      "title_zh": "初武",
+      "description_en": "Perform your first Finisher as Yasuke",
+      "description_zh": "扮演弥助完成首次处决",
+      "description_source": "official-zh",
+      "title": "初武",
+      "description": "扮演弥助完成首次处决"
     },
     {
       "api": "ACShadows_Ach_33",
       "id": 33,
-      "title": "ACShadows_Ach_33",
-      "description": ""
+      "title_en": "Master Samurai",
+      "title_zh": "至武",
+      "description_en": "Parry an incoming projectile",
+      "description_zh": "招架一次远程投射物",
+      "description_source": "official-zh",
+      "title": "至武",
+      "description": "招架一次远程投射物"
     },
     {
       "api": "ACShadows_Ach_34",
       "id": 34,
-      "title": "ACShadows_Ach_34",
-      "description": ""
+      "title_en": "Unstoppable",
+      "title_zh": "谁能挡我？",
+      "description_en": "Use Samurai Stand before performing a Finisher on an enemy",
+      "description_zh": "在处决一名敌人前使用武士屹立",
+      "description_source": "official-zh",
+      "title": "谁能挡我？",
+      "description": "在处决一名敌人前使用武士屹立"
     },
     {
       "api": "ACShadows_Ach_35",
       "id": 35,
-      "title": "ACShadows_Ach_35",
-      "description": ""
+      "title_en": "This is Japan, Actually",
+      "title_zh": "这就是日本！",
+      "description_en": "Kick an enemy from a high place",
+      "description_zh": "从高处踢下一名敌人",
+      "description_source": "official-zh",
+      "title": "这就是日本！",
+      "description": "从高处踢下一名敌人"
     },
     {
       "api": "ACShadows_Ach_36",
       "id": 36,
-      "title": "ACShadows_Ach_36",
-      "description": ""
+      "title_en": "Overdesign III",
+      "title_zh": "绝对保险 III",
+      "description_en": "Perform a Finisher on an enemy that is both Poisoned and Dazed",
+      "description_zh": "处决一名处于中毒与晕眩状态的敌人",
+      "description_source": "official-zh",
+      "title": "绝对保险 III",
+      "description": "处决一名处于中毒与晕眩状态的敌人"
     },
     {
       "api": "ACShadows_Ach_37",
       "id": 37,
-      "title": "ACShadows_Ach_37",
-      "description": ""
+      "title_en": "Final Hearing",
+      "title_zh": "终审",
+      "description_en": "Sheath your weapon immediately after an enemy dies from Bleed",
+      "description_zh": "在一名敌人流血而死后，立刻收起武器",
+      "description_source": "official-zh",
+      "title": "终审",
+      "description": "在一名敌人流血而死后，立刻收起武器"
     },
     {
       "api": "ACShadows_Ach_38",
       "id": 38,
-      "title": "ACShadows_Ach_38",
-      "description": ""
+      "title_en": "Adventurer",
+      "title_zh": "冒险家",
+      "description_en": "Shoot an enemy in the knee with an arrow",
+      "description_zh": "一箭射中一名敌人的膝盖",
+      "description_source": "official-zh",
+      "title": "冒险家",
+      "description": "一箭射中一名敌人的膝盖"
     },
     {
       "api": "ACShadows_Ach_39",
       "id": 39,
-      "title": "ACShadows_Ach_39",
-      "description": ""
+      "title_en": "Mortal Reminder",
+      "title_zh": "凡人皆有一死",
+      "description_en": "Complete an Objective Board",
+      "description_zh": "完成一个任务目标面板",
+      "description_source": "official-zh",
+      "title": "凡人皆有一死",
+      "description": "完成一个任务目标面板"
     },
     {
       "api": "ACShadows_Ach_40",
       "id": 40,
-      "title": "ACShadows_Ach_40",
-      "description": ""
+      "title_en": "Test Your Might",
+      "title_zh": "一试锋芒",
+      "description_en": "Defeat the final enemy in the tournament",
+      "description_zh": "在武道赛中击败最终对手",
+      "description_source": "official-zh",
+      "title": "一试锋芒",
+      "description": "在武道赛中击败最终对手"
     },
     {
       "api": "ACShadows_Ach_41",
       "id": 41,
-      "title": "ACShadows_Ach_41",
-      "description": ""
+      "title_en": "Kofun Raider",
+      "title_zh": "古坟丽影",
+      "description_en": "Complete your first kofun",
+      "description_zh": "探明首座古坟",
+      "description_source": "official-zh",
+      "title": "古坟丽影",
+      "description": "探明首座古坟"
     },
     {
       "api": "ACShadows_Ach_42",
       "id": 42,
-      "title": "ACShadows_Ach_42",
-      "description": ""
+      "title_en": "Good Form",
+      "title_zh": "因形得武",
+      "description_en": "Complete your first kata",
+      "description_zh": "完成首个武形",
+      "description_source": "official-zh",
+      "title": "因形得武",
+      "description": "完成首个武形"
     },
     {
       "api": "ACShadows_Ach_43",
       "id": 43,
-      "title": "ACShadows_Ach_43",
-      "description": ""
+      "title_en": "Zen Master",
+      "title_zh": "九字得禅",
+      "description_en": "Complete all Kuji-kiri",
+      "description_zh": "完成所有九字真言",
+      "description_source": "official-zh",
+      "title": "九字得禅",
+      "description": "完成所有九字真言"
     },
     {
       "api": "ACShadows_Ach_44",
       "id": 44,
-      "title": "ACShadows_Ach_44",
-      "description": ""
+      "title_en": "A Rare Occurrence",
+      "title_zh": "妙手丹青",
+      "description_en": "Complete all legendary sumi-e",
+      "description_zh": "完成所有传奇墨绘",
+      "description_source": "official-zh",
+      "title": "妙手丹青",
+      "description": "完成所有传奇墨绘"
     },
     {
       "api": "ACShadows_Ach_45",
       "id": 45,
-      "title": "ACShadows_Ach_45",
-      "description": ""
+      "title_en": "Collector",
+      "title_zh": "收藏大家",
+      "description_en": "Complete a collection",
+      "description_zh": "完成一组收藏",
+      "description_source": "official-zh",
+      "title": "收藏大家",
+      "description": "完成一组收藏"
     },
     {
       "api": "ACShadows_Ach_46",
       "id": 46,
-      "title": "ACShadows_Ach_46",
-      "description": ""
+      "title_en": "Sole Sanctum",
+      "title_zh": "藏身圣所",
+      "description_en": "Unlock the Hideout",
+      "description_zh": "解锁藏身处",
+      "description_source": "official-zh",
+      "title": "藏身圣所",
+      "description": "解锁藏身处"
     },
     {
       "api": "ACShadows_Ach_47",
       "id": 47,
-      "title": "ACShadows_Ach_47",
-      "description": ""
+      "title_en": "Chase the Morning",
+      "title_zh": "追逐朝阳",
+      "description_en": "Add a sumi-e to the Hideout",
+      "description_zh": "在藏身处内添置一幅墨绘",
+      "description_source": "official-zh",
+      "title": "追逐朝阳",
+      "description": "在藏身处内添置一幅墨绘"
     },
     {
       "api": "ACShadows_Ach_48",
       "id": 48,
-      "title": "ACShadows_Ach_48",
-      "description": ""
+      "title_en": "Against Wood and Stone",
+      "title_zh": "裁木砌石",
+      "description_en": "Fully upgrade a building in the Hideout",
+      "description_zh": "完全升级藏身处内的一座建筑",
+      "description_source": "official-zh",
+      "title": "裁木砌石",
+      "description": "完全升级藏身处内的一座建筑"
     },
     {
       "api": "ACShadows_Ach_49",
       "id": 49,
-      "title": "ACShadows_Ach_49",
-      "description": ""
+      "title_en": "Everybody Benefits!",
+      "title_zh": "人见人爱！",
+      "description_en": "Adopt a pet",
+      "description_zh": "收养一只宠物",
+      "description_source": "official-zh",
+      "title": "人见人爱！",
+      "description": "收养一只宠物"
     },
     {
       "api": "ACShadows_Ach_50",
       "id": 50,
-      "title": "ACShadows_Ach_50",
-      "description": ""
+      "title_en": "Happy Place",
+      "title_zh": "澄心静地",
+      "description_en": "Reach the highest point on the map",
+      "description_zh": "到达地图上的最高点",
+      "description_source": "official-zh",
+      "title": "澄心静地",
+      "description": "到达地图上的最高点"
     },
     {
       "api": "ACShadows_Ach_51",
       "id": 51,
-      "title": "ACShadows_Ach_51",
-      "description": ""
+      "title_en": "Pathfinder",
+      "title_zh": "行万里路",
+      "description_en": "Visit every province on the map",
+      "description_zh": "探访地图上的每一国",
+      "description_source": "official-zh",
+      "title": "行万里路",
+      "description": "探访地图上的每一国"
     },
     {
       "api": "ACShadows_Ach_52",
       "id": 52,
-      "title": "ACShadows_Ach_52",
-      "description": ""
+      "title_en": "Scouting Mission",
+      "title_zh": "侦查任务",
+      "description_en": "Gather information using a scout",
+      "description_zh": "用一名探子收集情报",
+      "description_source": "official-zh",
+      "title": "侦查任务",
+      "description": "用一名探子收集情报"
     },
     {
       "api": "ACShadows_Ach_53",
       "id": 53,
-      "title": "ACShadows_Ach_53",
-      "description": ""
+      "title_en": "Would You Kindly?",
+      "title_zh": "劳您大驾",
+      "description_en": "Complete a contract in each province",
+      "description_zh": "在每一国内完成一份合约",
+      "description_source": "official-zh",
+      "title": "劳您大驾",
+      "description": "在每一国内完成一份合约"
     },
     {
       "api": "ACShadows_Ach_54",
       "id": 54,
-      "title": "ACShadows_Ach_54",
-      "description": ""
+      "title_en": "Made You Look!",
+      "title_zh": "你果然来了！",
+      "description_en": "Look for treasure behind the waterfall in the Hideout",
+      "description_zh": "在藏身处内的瀑布后寻找宝藏",
+      "description_source": "official-zh",
+      "title": "你果然来了！",
+      "description": "在藏身处内的瀑布后寻找宝藏"
     },
     {
       "api": "ACShadows_Ach_55",
       "id": 55,
-      "title": "ACShadows_Ach_55",
-      "description": ""
+      "title_en": "Critical Hit!",
+      "title_zh": "致命一击！",
+      "description_en": "Complete the Seta River Killers",
+      "description_zh": "完成“濑田川杀手”",
+      "description_source": "official-zh",
+      "title": "致命一击！",
+      "description": "完成“濑田川杀手”"
     },
     {
       "api": "ACShadows_Ach_56",
       "id": 56,
-      "title": "ACShadows_Ach_56",
-      "description": ""
+      "title_en": "Enjoy the Ride",
+      "title_zh": "乐在其中",
+      "description_en": "Reach Level 80",
+      "description_zh": "达到 80 级",
+      "description_source": "official-zh",
+      "title": "乐在其中",
+      "description": "达到 80 级"
     },
     {
       "api": "ACShadows_Ach_57",
       "id": 57,
-      "title": "ACShadows_Ach_57",
-      "description": ""
+      "title_en": "Stars Unseen",
+      "title_zh": "胸有繁星",
+      "description_en": "Reach Knowledge Rank 10",
+      "description_zh": "达到 10 级知识位阶",
+      "description_source": "official-zh",
+      "title": "胸有繁星",
+      "description": "达到 10 级知识位阶"
     },
     {
       "api": "ACShadows_Ach_58",
       "id": 58,
-      "title": "ACShadows_Ach_58",
-      "description": ""
+      "title_en": "Worth Its Wait",
+      "title_zh": "值得等待",
+      "description_en": "Obtain two golden katana",
+      "description_zh": "获得两柄金武士刀",
+      "description_source": "official-zh",
+      "title": "值得等待",
+      "description": "获得两柄金武士刀"
     },
     {
       "api": "ACShadows_Ach_59",
       "id": 59,
-      "title": "ACShadows_Ach_59",
-      "description": ""
+      "title_en": "Ran",
+      "title_zh": "逃出生天",
+      "description_en": "Escape Sumoto Castle (Claws of Awaji)",
+      "description_zh": "逃离洲本城（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "逃出生天",
+      "description": "逃离洲本城（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_60",
       "id": 60,
-      "title": "ACShadows_Ach_60",
-      "description": ""
+      "title_en": "Hunters Hunted",
+      "title_zh": "反将一军",
+      "description_en": "Defeat all three of Yukari's taisho (Claws of Awaji)",
+      "description_zh": "击败由香里的所有大将（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "反将一军",
+      "description": "击败由香里的所有大将（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_61",
       "id": 61,
-      "title": "ACShadows_Ach_61",
-      "description": ""
+      "title_en": "Unity",
+      "title_zh": "家国一统",
+      "description_en": "Return the Regalia to the Emperor (Claws of Awaji)",
+      "description_zh": "将神器还给天皇（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "家国一统",
+      "description": "将神器还给天皇（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_62",
       "id": 62,
-      "title": "ACShadows_Ach_62",
-      "description": ""
+      "title_en": "Clawless",
+      "title_zh": "斩尽利爪",
+      "description_en": "Eliminate all targets in Awaji (Claws of Awaji)",
+      "description_zh": "消灭淡路岛上的所有目标（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "斩尽利爪",
+      "description": "消灭淡路岛上的所有目标（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_63",
       "id": 63,
-      "title": "ACShadows_Ach_63",
-      "description": ""
+      "title_en": "The Stick of Truth",
+      "title_zh": "棒下出真理",
+      "description_en": "Equip a Legendary Bo (Claws of Awaji)",
+      "description_zh": "装备传奇长棒（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "棒下出真理",
+      "description": "装备传奇长棒（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_64",
       "id": 64,
-      "title": "ACShadows_Ach_64",
-      "description": ""
+      "title_en": "One, Two, Sweep",
+      "title_zh": "一、二，扫",
+      "description_en": "Eliminate an enemy after using all three postures of the Bo in a single combat (Claws of Awaji)",
+      "description_zh": "在一次战斗中使用长棒的三种架势后消灭敌人（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "一、二，扫",
+      "description": "在一次战斗中使用长棒的三种架势后消灭敌人（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_65",
       "id": 65,
-      "title": "ACShadows_Ach_65",
-      "description": ""
+      "title_en": "Slice of Life",
+      "title_zh": "凋落生机",
+      "description_en": "Kill 5 enemies with one single Wind Slash strike (Claws of Awaji)",
+      "description_zh": "使用一招狂风斩击杀 5 个敌人（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "凋落生机",
+      "description": "使用一招狂风斩击杀 5 个敌人（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_66",
       "id": 66,
-      "title": "ACShadows_Ach_66",
-      "description": ""
+      "title_en": "Backfire",
+      "title_zh": "引火烧身",
+      "description_en": "Kill an enemy with a Tezutsu that you dropped after being hit by that enemy (Claws of Awaji)",
+      "description_zh": "用手筒掉落的爆炸击杀打断你手筒爆冲的敌人（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "引火烧身",
+      "description": "用手筒掉落的爆炸击杀打断你手筒爆冲的敌人（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_67",
       "id": 67,
-      "title": "ACShadows_Ach_67",
-      "description": ""
+      "title_en": "Assassin's Focus",
+      "title_zh": "刺客专注",
+      "description_en": "Eliminate 7 enemies through one single use of Windstep (Claws of Awaji)",
+      "description_zh": "单次使用御风步期间消灭 7 名敌人（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "刺客专注",
+      "description": "单次使用御风步期间消灭 7 名敌人（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_68",
       "id": 68,
-      "title": "ACShadows_Ach_68",
-      "description": ""
+      "title_en": "Boat Rocked",
+      "title_zh": "撼舟风浪",
+      "description_en": "Defeat the Old Ashigaru (Claws of Awaji)",
+      "description_zh": "击败老足轻（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "撼舟风浪",
+      "description": "击败老足轻（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_69",
       "id": 69,
-      "title": "ACShadows_Ach_69",
-      "description": ""
+      "title_en": "Breathtaking!",
+      "title_zh": "美不胜收！",
+      "description_en": "Complete all Landscape Sumi-e in Awaji (Claws of Awaji)",
+      "description_zh": "完成淡路岛上的所有山水墨绘（淡路之爪）",
+      "description_source": "official-zh",
+      "title": "美不胜收！",
+      "description": "完成淡路岛上的所有山水墨绘（淡路之爪）"
     },
     {
       "api": "ACShadows_Ach_70",
       "id": 70,
-      "title": "ACShadows_Ach_70",
-      "description": ""
+      "title_en": "Master Builder",
+      "title_zh": "建筑大师",
+      "description_en": "Reach Hideout level 13",
+      "description_zh": "藏身处达到 13 级",
+      "description_source": "official-zh",
+      "title": "建筑大师",
+      "description": "藏身处达到 13 级"
     },
     {
       "api": "ACShadows_Ach_71",
       "id": 71,
-      "title": "ACShadows_Ach_71",
-      "description": ""
+      "title_en": "Skill Swap",
+      "title_zh": "技能交换",
+      "description_en": "Train Kinu and Kane",
+      "description_zh": "训练银和金",
+      "description_source": "official-zh",
+      "title": "技能交换",
+      "description": "训练银和金"
     },
     {
       "api": "ACShadows_Ach_72",
       "id": 72,
-      "title": "ACShadows_Ach_72",
-      "description": ""
+      "title_en": "All Clear",
+      "title_zh": "大扫荡",
+      "description_en": "Complete 5 Corrupted Castles",
+      "description_zh": "完成 5 个错乱之城",
+      "description_source": "official-zh",
+      "title": "大扫荡",
+      "description": "完成 5 个错乱之城"
     },
     {
       "api": "ACShadows_Ach_73",
       "id": 73,
-      "title": "ACShadows_Ach_73",
-      "description": ""
+      "title_en": "End of Order",
+      "title_zh": "终结教团",
+      "description_en": "Defeat the Templars",
+      "description_zh": "击败圣殿骑士",
+      "description_source": "official-zh",
+      "title": "终结教团",
+      "description": "击败圣殿骑士"
     },
     {
       "api": "ACShadows_Ach_74",
       "id": 74,
-      "title": "ACShadows_Ach_74",
-      "description": ""
+      "title_en": "Infinite Introduction",
+      "title_zh": "骇入无限",
+      "description_en": "Activate an Exploit",
+      "description_zh": "启用一项修改器",
+      "description_source": "official-zh",
+      "title": "骇入无限",
+      "description": "启用一项修改器"
     },
     {
       "api": "ACShadows_Ach_75",
       "id": 75,
-      "title": "ACShadows_Ach_75",
-      "description": ""
+      "title_en": "MOD Runner",
+      "title_zh": "模改高手",
+      "description_en": "Complete a Challenge Level 10 Domain",
+      "description_zh": "完成一个挑战等级10的模改领域",
+      "description_source": "official-zh",
+      "title": "模改高手",
+      "description": "完成一个挑战等级10的模改领域"
     }
   ]
 }

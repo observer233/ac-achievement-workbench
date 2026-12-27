@@ -21,12 +21,14 @@ import urllib.request
 import webbrowser
 from dataclasses import dataclass
 
-VERSION = '0.3.0'
+VERSION = '0.3.1'
 from pathlib import Path
 from i18n import L, tr, configure, game_name
+import achievement_localization as localization
 
 BASE = Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent
 SEED = Path(getattr(sys, '_MEIPASS', BASE)) / 'achievements.json'
+CATALOG_CACHE = Path(os.environ.get('LOCALAPPDATA', str(Path.home()))) / 'AC-Achievement-Workbench' / 'catalog.json'
 OUTPUT = BASE / 'exports'
 PREFERENCES = BASE / 'preferences.json'
 SOURCE = 'https://github.com/Haoose/UPLAY_GAME_ID'
@@ -269,8 +271,8 @@ def schema_achievements(path: Path, appid: int) -> list[dict]:
                 continue
             api = str(bit['name'])
             display = bit.get('display', {})
-            achievements.append({'api': api, 'title': display_text(display.get('name'), api),
-                'description': display_text(display.get('desc'), ''), 'id': numeric_id(api,appid)})
+            meta=localization.from_schema(appid,api,display.get('name'),display.get('desc'))
+            achievements.append(localization.display({'api':api,'id':numeric_id(api,appid),**meta},tr('zh','en')))
     return unique_achievements(achievements)
 
 
@@ -288,7 +290,7 @@ def unique_achievements(rows: list[dict]) -> list[dict]:
 
 
 def public_row(api: str, appid: int) -> dict:
-    return {'api':api, 'title':api, 'description':tr('Steam 官方公开的内部名称。简体中文名称与说明需要本机 Steam schema；可在官方成就页查看。','Public Steam API name. Localized names and descriptions require a local Steam schema.'), 'id':numeric_id(api,appid)}
+    return localization.display({'api':api,'title_en':api,'id':numeric_id(api,appid)},tr('zh','en'))
 
 
 def public_catalog(appid: int) -> list[dict]:
@@ -299,16 +301,26 @@ def public_catalog(appid: int) -> list[dict]:
 
 
 def fetch_global(game: Game) -> list[dict]:
-    url = ('https://api.steampowered.com/ISteamUserStats/'
-           f'GetGlobalAchievementPercentagesForApp/v2/?gameid={game.appid}')
-    req = urllib.request.Request(url, headers={'User-Agent':'AC-Achievement-Workbench/1.0'})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        raw = response.read(5_000_001)
-    if len(raw) > 5_000_000:
-        raise ValueError('Steam 响应过大')
-    data = json.loads(raw)
-    rows = data.get('achievementpercentages', {}).get('achievements', [])
-    return unique_achievements([public_row(x['name'],game.appid) for x in rows if isinstance(x.get('name'), str)])
+    rows=localization.public_fields(game.appid)
+    return unique_achievements([localization.display(dict(r,id=numeric_id(r['api'],game.appid)),tr('zh','en')) for r in rows])
+
+
+def read_catalog(path):
+    try:
+        result=json.loads(path.read_text(encoding='utf-8'))
+        return result if isinstance(result,dict) else {}
+    except (OSError,ValueError):return {}
+
+
+def save_catalog(appid,rows):
+    # Persist only public catalog data, never unlock status or account identifiers.
+    data=read_catalog(CATALOG_CACHE)
+    keys=('api','id','title_en','title_zh','description_en','description_zh','description_source')
+    data[str(appid)]=[{k:r[k] for k in keys if k in r} for r in rows]
+    CATALOG_CACHE.parent.mkdir(parents=True,exist_ok=True)
+    temp=CATALOG_CACHE.with_suffix('.tmp')
+    temp.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+    temp.replace(CATALOG_CACHE)
 
 
 def existing(paths):
@@ -477,11 +489,10 @@ def gui(smoke=False):
     style.configure('TButton', padding=6)
 
     stats, _, _, _ = scan()
-    try:
-        seed = json.loads(SEED.read_text(encoding='utf-8'))
-    except (OSError, ValueError):
-        seed = {}
-    online = {}
+    seed=read_catalog(SEED)
+    cached=read_catalog(CATALOG_CACHE)
+    online={int(k):v for k,v in cached.items() if k.isdigit() and isinstance(v,list)}
+    catalog_busy=False
     source_name = tk.StringVar()
     game_title = tk.StringVar(value=L('请选择游戏'))
     info = tk.StringVar(value=L('扫描完成。选择左侧游戏查看详情。'))
@@ -499,6 +510,7 @@ def gui(smoke=False):
     ttk.Label(head,text=L('刺客信条 · 成就工作台'),style='Title.TLabel').pack(side='left')
     ttk.Label(head,text=tr('Steam / Ubisoft Connect · 成就工具','Steam / Ubisoft Connect · Achievement tools'),foreground='#64748b').pack(side='left',padx=16)
     ttk.Button(head,text=L('重新扫描'),command=lambda:rescan()).pack(side='right')
+    ttk.Button(head,text=tr('更新全部成就要求','Refresh all requirements'),command=lambda:fetch_all()).pack(side='right',padx=6)
     ttk.Button(head,text=tr('English','中文'),command=lambda:switch_language()).pack(side='right',padx=6)
     body = ttk.PanedWindow(root, orient='horizontal')
     body.pack(fill='both',expand=True,padx=16,pady=(0,8))
@@ -592,10 +604,12 @@ def gui(smoke=False):
                 current['rows']=schema_achievements(schema,g.appid)
                 if current['rows']: current['schema_status']=L('本机 Steam schema');break
             except (OSError,ValueError): pass
-        if not current['rows'] and str(g.appid) in seed:
-            current['rows']=[dict(r) for r in seed[str(g.appid)]];current['schema_status']=L('随附 Steam schema 目录')
-        if not current['rows'] and g.appid in online:
-            current['rows']=[dict(r) for r in online[g.appid]];current['schema_status']=L('Steam 公共 API')
+        catalog=online.get(g.appid,seed.get(str(g.appid),[]))
+        if not current['rows'] and catalog:
+            current['rows']=[localization.display(r,tr('zh','en')) for r in catalog];current['schema_status']=tr('本地中文成就目录','Local achievement catalog')
+        elif catalog:
+            by_api={r['api']:r for r in catalog}
+            current['rows']=[localization.merge_display(r,by_api.get(r['api']),tr('zh','en')) for r in current['rows']]
         if not current['rows'] and g.appid in PUBLIC_RANGES:
             current['rows']=public_catalog(g.appid);current['schema_status']=L('随附 Steam 官方公共 API 编号（英文内部名）')
         if g.no_achievements and not current['rows']:current['schema_status']=L('未见 Steam 成就支持')
@@ -686,22 +700,65 @@ def gui(smoke=False):
         except (OSError,ValueError,KeyError,TypeError) as e:messagebox.showerror(L('导入失败'),str(e))
 
     def fetch():
+        nonlocal catalog_busy
         g=current['game']
         if not g:return
+        if catalog_busy:
+            status.set(tr('成就目录正在更新，请稍候。','Catalog refresh already running.'));return
+        catalog_busy=True
         status.set(tr(f'正在读取 Steam App {g.appid} 公共成就列表（不发送账号或存档）…',f'Fetching public catalog for Steam app {g.appid}; no account or save data sent…'))
         def done(rows,error):
+            nonlocal catalog_busy
+            catalog_busy=False
             if error:status.set(tr(f'Steam 公共列表获取失败：{error}。可用本机 schema 或官方成就页。',f'Steam catalog request failed: {error}. Use the local schema or official page.'));return
             if not rows:
                 status.set(L('Steam 公共接口没有返回成就；保留现有目录，请通过官方成就页核实。'));return
             online[g.appid]=rows
+            try:save_catalog(g.appid,rows)
+            except OSError:pass
             if current['game']==g:
                 by_api={r['api']:r for r in current['rows']}
-                current.update(rows=unique_achievements([by_api.get(r['api'],r) for r in rows]),plan={},schema_status=L('Steam 公共 API + 已有中文 metadata'));consent.set(False);update_info();render_rows()
-            status.set(tr(f'Steam 返回 {len(rows)} 项公开定义。未验证的映射仍需核对。',f'Steam returned {len(rows)} public definitions. Candidate mappings still require verification.'))
+                current.update(rows=unique_achievements([localization.merge_display(by_api.get(r['api'],r),r,tr('zh','en')) for r in rows]),plan={},schema_status=tr('Steam 公共成就目录（中文要求）','Steam public achievement catalog'));consent.set(False);update_info();render_rows()
+            translated=sum(bool(r.get('description_zh')) for r in rows)
+            status.set(tr(f'Steam 返回 {len(rows)} 项；中文要求 {translated}/{len(rows)}。缺少翻译时显示原文，不编造条件。',f'Steam returned {len(rows)} definitions; Chinese requirements {translated}/{len(rows)}. Missing translations retain original text.'))
         def worker():
             try:rows=fetch_global(g);root.after(0,lambda:done(rows,None))
             except Exception as exc:msg=str(exc);root.after(0,lambda:done([],msg))
         threading.Thread(target=worker,daemon=True).start()
+
+    def fetch_all():
+        nonlocal catalog_busy
+        if catalog_busy:return
+        if not messagebox.askyesno(tr('更新全部成就要求','Refresh all requirements'),tr('从 Steam 官方公共接口更新所有支持的游戏名称和要求，并保存离线目录。只发送游戏 AppID 和语言，不发送账号或存档；是否继续？','Update names and requirements for all supported games from the public Steam API and save an offline catalog? Only game AppIDs and languages are sent; no accounts or saves.')):return
+        catalog_busy=True
+        games=[g for g in GAMES if not g.no_achievements]
+        status.set(tr('正在逐个更新公共目录…','Refreshing public catalogs…'))
+        def done(results,failed):
+            nonlocal catalog_busy
+            catalog_busy=False
+            for game,rows in results:
+                online[game.appid]=rows
+                try:save_catalog(game.appid,rows)
+                except OSError:pass
+                if current['game']==game:
+                    existing={r['api']:r for r in current['rows']}
+                    for row in rows:
+                        api=row['api'];existing[api]=localization.merge_display(existing.get(api,row),row,tr('zh','en'))
+                    current['rows']=unique_achievements(list(existing.values()))
+                    update_info();render_rows()
+            count=sum(len(rows) for _,rows in results);translated=sum(bool(row.get('description_zh')) for _,rows in results for row in rows)
+            status.set(tr(f'更新完成：{len(results)}/{len(games)} 部游戏，{translated}/{count} 项中文要求；失败 {len(failed)} 部。未获取的目录保留原值。',f'Refreshed {len(results)}/{len(games)} games; {translated}/{count} Chinese requirements; {len(failed)} failed. Previous catalogs retained.'))
+        def work():
+            results=[];failed=[]
+            for i,game in enumerate(games,1):
+                root.after(0,lambda i=i,game=game:status.set(tr(f'正在更新 {i}/{len(games)}：{game_name(game)}',f'Refreshing {i}/{len(games)}: {game_name(game)}')))
+                try:
+                    rows=fetch_global(game)
+                    if rows:results.append((game,rows))
+                    else:failed.append(game.appid)
+                except (OSError,ValueError,TypeError):failed.append(game.appid)
+            root.after(0,lambda:done(results,failed))
+        threading.Thread(target=work,daemon=True).start()
 
     def open_page():
         if current['game']:webbrowser.open(f'https://steamcommunity.com/stats/{current["game"].appid}/achievements/?l={tr("schinese","english")}')
@@ -759,7 +816,7 @@ def gui(smoke=False):
     def selected(_=None):
         sel=tree.selection()
         if sel:
-            r=current['tree_ids'].get(sel[0],{});desc.set(r.get('description') or r.get('title',''))
+            r=current['tree_ids'].get(sel[0],{});desc.set(tr('成就要求：','Requirement: ')+(r.get('description') or tr('暂无要求','Unavailable')))
     game_tree.bind('<<TreeviewSelect>>',on_game)
     tree.bind('<<TreeviewSelect>>',selected)
     spool_box.bind('<<ComboboxSelected>>',lambda _:load_spool(Path(source_name.get())))
@@ -815,7 +872,10 @@ def main():
     configure(lang)
     if args.seed or args.diagnose:
         report,*_=scan();cache=seed_catalog(report)
-        if args.seed:SEED.write_text(json.dumps(cache,ensure_ascii=False,indent=2),encoding='utf-8')
+        if args.seed:
+            existing_seed=read_catalog(SEED)
+            existing_seed.update(cache)
+            SEED.write_text(json.dumps(existing_seed,ensure_ascii=False,indent=2),encoding='utf-8')
         for g in GAMES:
             s=report[g.appid];counts=[]
             for p in s['spools']:

@@ -140,3 +140,8 @@ Version v0.2.0-beta. The diagrams use actual button names and synthetic data, no
 
 ![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
 
+
+
+## Chinese achievement requirements
+
+Chinese UI preserves official achievement names, or the original English title if a Chinese name is unavailable. Requirements use official Chinese text or curated translations. Use **Refresh all requirements** to cache public definitions. See [coverage](docs/achievement-localization.md) and the [illustrated guide](docs/tutorials/v0.3.1-beta/guide.en.md).

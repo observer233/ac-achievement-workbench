@@ -120,3 +120,8 @@ py -3.12 build_release.py
 
 ![Check Steam account status / 检查 Steam 账号成就状态](docs/tutorials/v0.2.0-beta/08-verify.png)
 
+
+
+## 成就要求中文化
+
+中文模式保留官方成就名称，没有官方中文名称时保持英文。成就要求优先使用简体中文或人工翻译，点击「更新全部成就要求」获取并保存公开目录。查看[数据覆盖](docs/achievement-localization.md)和[图文教程](docs/tutorials/v0.3.1-beta/guide.zh-CN.md)。

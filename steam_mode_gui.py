@@ -8,6 +8,7 @@ import threading
 import webbrowser
 
 import steam_bridge as bridge
+import achievement_localization as localization
 from i18n import tr, game_name
 
 
@@ -39,8 +40,8 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
     session_status=tk.StringVar(value=tr("尚未连接 Steam；下方仅为本地成就定义。","Steam not connected; the table initially shows local definitions only."))
     search=tk.StringVar()
     missing=tk.BooleanVar(value=False)
-    rows=[dict(api=r["api"],title=r.get("title") or r["api"],description=r.get("description",""),
-               unlocked=None,timestamp=None) for r in local_rows if not r["api"].startswith("local:")]
+    catalog_metadata={r["api"]:r for r in local_rows if not r["api"].startswith("local:")}
+    rows=[dict(r,unlocked=None,timestamp=None) for r in catalog_metadata.values()]
     state={"sdk":None,"busy":False,"live":False,"account":None,"rows":rows,"permissions":permissions}
     events=queue.Queue()
 
@@ -87,7 +88,7 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
         table.delete(*table.get_children());iid_to_row.clear()
         q=search.get().strip().lower()
         for i,r in enumerate(state["rows"]):
-            if q and q not in (r["api"]+" "+r["title"]).lower():continue
+            if q and q not in (r["api"]+" "+r["title"]+" "+r.get("description", "")).lower():continue
             if missing.get() and r["unlocked"] is not False:continue
             value=state["permissions"].get(r["api"]);kind=bridge.permission_label(value)
             p=tr("客户端可写","Client-writable") if kind=="client" else tr("服务器保护","Server-protected") if kind=="protected" else tr("未知，不写入","Unknown — blocked")
@@ -112,11 +113,12 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
         selected=[iid_to_row[i] for i in table.selection() if i in iid_to_row]
         if selected:
             r=selected[0];permission=state["permissions"].get(r["api"])
+            requirement=tr("成就要求：","Requirement: ")+(r.get("description") or tr("暂无要求","Unavailable"))
             if permission is not None and permission!=0:
-                detail.set(tr(f"{r['api']}：Steam 定义限制客户端写入（权限 {permission}）。仅靠模拟 Steam 启动无法解锁；需要官方游戏/服务处理。",
+                detail.set(requirement+"\n"+tr(f"{r['api']}：Steam 定义限制客户端写入（权限 {permission}）。仅靠模拟 Steam 启动无法解锁；需要官方游戏/服务处理。",
                     f"{r['api']}: Steam restricts client writes (permission {permission}). A Steam session alone cannot unlock it; the official game/service must handle it."))
-            elif permission is None: detail.set(tr("本地没有该成就的可靠权限定义；禁止写入。","No reliable local permission definition; writes blocked."))
-            else:detail.set(r["description"] or r["title"])
+            elif permission is None: detail.set(requirement+"\n"+tr("本地没有该成就的可靠权限定义；禁止写入。","No reliable local permission definition; writes blocked."))
+            else:detail.set(requirement)
         else:detail.set(tr("选择一行查看操作条件。","Select a row to inspect the conditions."))
         buttons()
 
@@ -174,15 +176,37 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
             return result
         start_job("apply",submit)
 
+    def show_failure(reason):
+        reason=str(reason)
+        hint=tr("请保留下面的完整错误信息。","Keep the full error below.")
+        for key,zh,en in [
+            ("user changed","所选 SteamID 与实际登录账号不一致。请重新选择当前账号。","Select the currently signed-in SteamID."),
+            ("initialization","请确认 Steam 在线、工具与 Steam 使用相同 Windows 用户和权限。若仍失败，未安装游戏的会话可能不可用。","Check Steam online status and matching Windows privileges. Uninstalled sessions may be unavailable."),
+            ("license","请检查当前账号是否拥有该 Steam 版本。","Check the Steam license for this edition."),
+            ("runtime","请重新选择本机签名有效的兼容运行库。","Choose a compatible signed local runtime."),
+            ("stats","未收到有效成就数据。请先打开 Steam 个人成就页核实。","Check the Steam achievement page before retrying."),
+            ("offline","请先登录 Steam 并切换至在线模式。","Sign in and switch Steam to online mode.")]:
+            if key in reason.lower():
+                hint=tr(zh,en)
+                break
+        session_status.set(hint)
+        messagebox.showerror(tr("Steam 会话失败","Steam session failed"),hint+"\n\n"+reason,parent=win)
+
     def use_result(result):
         if not result.get("ok"):
             state.update(live=False,account=None)
             state["rows"]=[dict(r,unlocked=None,timestamp=None) for r in state["rows"]]
-            session_status.set(tr("Steam 会话未确认：","Steam session not confirmed: ")+str(result.get("error","Unknown error")))
+            show_failure(result.get("error","Unknown error"))
             render();return False
         if result.get("steamid")!=display_account.get(account.get()) or result.get("appid")!=game.appid:
             state.update(live=False,account=None);session_status.set(tr("账号或游戏已改变，请重新读取。","Account or game changed; read again."));render();return False
-        state.update(rows=result["rows"],permissions=result["permissions"],live=True,account=result["steamid"])
+        rows=[]
+        for row in result["rows"]:
+            source=catalog_metadata.get(row["api"],{})
+            title=row.get("title",row["api"]);desc=row.get("description","")
+            fallback=localization.fields(game.appid,row["api"],title,title if localization.han(title) else '', '',desc,desc if localization.han(desc) else '')
+            rows.append(localization.merge_display(dict(row,**fallback),source,tr('zh','en')))
+        state.update(rows=rows,permissions=result["permissions"],live=True,account=result["steamid"])
         render();return True
 
     def poll():
@@ -193,7 +217,7 @@ def open_steam_mode(parent, game, steam_roots, local_rows, cache_count, parse_bi
             return
         state["busy"]=False
         if error:
-            session_status.set(error)
+            show_failure(error)
         elif kind=="runtime":
             state["sdk"]=result
             runtime.set(tr("已找到 Valve 签名 Steamworks 运行库（不分发 DLL）。","Valve-signed Steamworks runtime found (DLL is not distributed).") if result else

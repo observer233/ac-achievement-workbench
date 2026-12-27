@@ -12,13 +12,13 @@ from ac_workbench import VERSION
 
 ROOT=Path(__file__).resolve().parent
 SOURCE_FILES=(
-    'ac_workbench.py','i18n.py','achievements.json','test_workbench.py',
+    'ac_workbench.py','i18n.py','achievements.json','achievement_localization.py','achievement_translations.json','test_localization.py','test_workbench.py',
     'steam_bridge.py','steam_mode_gui.py','test_steam_bridge.py',
     'README.md','README.zh-CN.md','LICENSE','CHANGELOG.md','CONTRIBUTING.md',
     'requirements-build.txt','build_release.py','package_msi.py','run.cmd',
-    '.gitignore','docs/compatibility.md','docs/brand.svg',
+    '.gitignore','docs/compatibility.md','docs/achievement-localization.md','docs/brand.svg',
     '.github/workflows/release.yml','.github/workflows/release-docs.yml','.github/ISSUE_TEMPLATE/bug_report.yml',
-    'docs/generate_tutorials.ps1','docs/generate_steam_tutorials.ps1','docs/prepare_release_notes.py','docs/tutorials/README.md',
+    'docs/generate_tutorials.ps1','docs/generate_steam_tutorials.ps1','docs/generate_localization_tutorials.ps1','docs/prepare_release_notes.py','docs/tutorials/README.md',
 )
 
 # Versioned documentation is part of the offline source distribution. Keep the
@@ -45,7 +45,7 @@ def main():
         payload=ROOT/'build_release_payload';payload.mkdir(exist_ok=True)
         build=ROOT/'build_release_work';build.mkdir(exist_ok=True)
         run=[sys.executable,'-m','PyInstaller','--noconfirm','--onefile','--windowed','--name','AC_Achievement_Workbench',
-             '--add-data',str(ROOT/'achievements.json')+';.', '--distpath',str(payload),'--workpath',str(build),'--specpath',str(build),str(ROOT/'ac_workbench.py')]
+             '--add-data',str(ROOT/'achievements.json')+';.', '--add-data',str(ROOT/'achievement_translations.json')+';.', '--distpath',str(payload),'--workpath',str(build),'--specpath',str(build),str(ROOT/'ac_workbench.py')]
         subprocess.run(run,check=True,cwd=ROOT)
         exe=payload/'AC_Achievement_Workbench.exe'
         subprocess.run([str(exe),'--smoke','--lang','en'],check=True,timeout=60)

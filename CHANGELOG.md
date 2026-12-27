@@ -1,3 +1,10 @@
+# v0.3.1-beta — Localization preview
+
+- Keep original achievement names when no official Chinese name exists; translate requirements independently.
+- 277 verified bilingual definitions across four games and 139 supplemental curated requirements across six older games.
+- Public Steam catalog refresh, persistent offline cache, search by Chinese requirement and separate Steam permission diagnostics.
+- New illustrated bilingual guide. Full-series offline coverage and Windows binary build remain unverified.
+
 # v0.3.0-beta
 
 - Experimental opt-in Steamworks worker for uninstalled catalog titles, account/license/AppID verification, real achievement status retrieval and permission diagnostics.
